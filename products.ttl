@@ -1,0 +1,3976 @@
+@prefix ex: <http://example.com/shop/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.com/shop/image/37138028855469> a ex:Image ;
+    ex:height 5246 ;
+    ex:product <http://example.com/shop/product/8180628652205> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A0791.jpg?v=1747063459" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37138028888237> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180628652205> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A0814.jpg?v=1747063459" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37138028921005> a ex:Image ;
+    ex:height 5452 ;
+    ex:product <http://example.com/shop/product/8180628652205> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A0782.jpg?v=1747063459" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37138028953773> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180628652205> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A0818.jpg?v=1747063459" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37138028986541> a ex:Image ;
+    ex:height 5548 ;
+    ex:product <http://example.com/shop/product/8180628652205> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A0802.jpg?v=1747063459" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37138029019309> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180628652205> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A0810.jpg?v=1747063459" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37138029052077> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180628652205> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A0827.jpg?v=1747063459" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37138101436589> a ex:Image ;
+    ex:height 6250 ;
+    ex:product <http://example.com/shop/product/8180628619437> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A0687.jpg?v=1747064698" ;
+    ex:width 3993 .
+
+<http://example.com/shop/image/37138116706477> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180628619437> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A0676.jpg?v=1747064698" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37138116739245> a ex:Image ;
+    ex:height 5533 ;
+    ex:product <http://example.com/shop/product/8180628619437> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A0677.jpg?v=1747064676" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37138116804781> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180628619437> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A0682.jpg?v=1747064676" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37138116837549> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180628619437> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A0690.jpg?v=1747064676" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37138116870317> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180628619437> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A0680.jpg?v=1747064676" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37138116903085> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180628619437> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A0691.jpg?v=1747064676" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37138217959597> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A0898.jpg?v=1752913342" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37138217992365> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A0893.jpg?v=1752913342" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37138298405037> a ex:Image ;
+    ex:height 5926 ;
+    ex:product <http://example.com/shop/product/8180628422829> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A1320.jpg?v=1747068037" ;
+    ex:width 4155 .
+
+<http://example.com/shop/image/37138298437805> a ex:Image ;
+    ex:height 5823 ;
+    ex:product <http://example.com/shop/product/8180628422829> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A1318.jpg?v=1747068037" ;
+    ex:width 4214 .
+
+<http://example.com/shop/image/37138303647917> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628422829> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A1310.jpg?v=1747068029" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/37138303680685> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628422829> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A1343.jpg?v=1747068030" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/37138303713453> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628422829> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A1330.jpg?v=1747068030" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/37138314854573> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AMT06655.jpg?v=1752913342" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37138314920109> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AMT06657.jpg?v=1752913342" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37138314952877> a ex:Image ;
+    ex:height 2667 ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AMT06684.jpg?v=1752913342" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37138315116717> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AMT06703.jpg?v=1752913342" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37138315149485> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AMT06706.jpg?v=1752913342" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37138321801389> a ex:Image ;
+    ex:height 2667 ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AMT00852.jpg?v=1752913342" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37138321834157> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AMT00835.jpg?v=1752913342" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37138321965229> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AMT00885.jpg?v=1752913342" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37138333139117> a ex:Image ;
+    ex:height 2667 ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AMT00608.jpg?v=1752913342" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37138333270189> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AMT00598.jpg?v=1752913342" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37425844256941> a ex:Image ;
+    ex:height 2714 ;
+    ex:product <http://example.com/shop/product/8180625899693>,
+        <http://example.com/shop/product/8180626456749> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A0839.jpg?v=1752595902" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/37425845043373> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180625932461> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A0862.jpg?v=1750242190" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/37425845076141> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180625965229>,
+        <http://example.com/shop/product/8180626030765> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A0866.jpg?v=1752594035" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/37425845141677> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A0855_e952255a-b318-4008-bc67-0028aeb68fdb.jpg?v=1750242191" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/37425845174445> a ex:Image ;
+    ex:height 2714 ;
+    ex:product <http://example.com/shop/product/8180626129069>,
+        <http://example.com/shop/product/8180626161837>,
+        <http://example.com/shop/product/8180626194605>,
+        <http://example.com/shop/product/8180628062381> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A0839_a980f226-704c-482e-8630-15a65a7615af.jpg?v=1752486523" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/37425845207213> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A0851_20a79aba-9cee-4f1b-b169-e811a2b3893d.jpg?v=1750242191" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/37425845239981> a ex:Image ;
+    ex:height 2777 ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A0847_d9c33e1b-54cd-4cbc-ad29-50c4f427e78d.jpg?v=1750242191" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/37425845272749> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A0856_7efaef6b-d88b-46f1-b049-bab3f57a2575.jpg?v=1750242191" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/37425845305517> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A0841_e5a537e7-937a-429a-85ac-43b6a1c9e341.jpg?v=1750242191" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/37425845371053> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A0862_f3212dde-c380-48b9-a490-a1222f8711da.jpg?v=1750242191" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/37473915437229> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AMT09805.jpg?v=1750757166" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/37473915469997> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AMT09801.jpg?v=1750757166" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/37473915502765> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AMT09839.jpg?v=1750757166" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/37473915568301> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AMT09828.jpg?v=1750757166" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/37473915601069> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AMT09862.jpg?v=1750757166" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/37473915633837> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AMT09831.jpg?v=1750757166" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/37473915764909> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AMT09821.jpg?v=1750757166" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/37529026756781> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628619437> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A0937.jpg?v=1751439274" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/37529026920621> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628619437> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A0963.jpg?v=1751439274" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/37529026953389> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628619437> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A0924.jpg?v=1751439485" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/37529026986157> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628619437> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A0931.jpg?v=1751439274" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/37529027018925> a ex:Image ;
+    ex:height 3019 ;
+    ex:product <http://example.com/shop/product/8180628619437> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A0946.jpg?v=1751439274" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/37529083052205> a ex:Image ;
+    ex:height 2000 ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AMT06782.jpg?v=1752913342" ;
+    ex:width 3000 .
+
+<http://example.com/shop/image/37529083150509> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AMT06776.jpg?v=1752913342" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/37529097961645> a ex:Image ;
+    ex:height 2000 ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AMT00307.jpg?v=1752913342" ;
+    ex:width 3000 .
+
+<http://example.com/shop/image/37529098092717> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AMT00272.jpg?v=1752913342" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/37610029908141> a ex:Image ;
+    ex:height 5991 ;
+    ex:product <http://example.com/shop/product/8180626194605> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08694.jpg?v=1752332818" ;
+    ex:width 3994 .
+
+<http://example.com/shop/image/37610030006445> a ex:Image ;
+    ex:height 5883 ;
+    ex:product <http://example.com/shop/product/8180626194605> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08496.jpg?v=1752332818" ;
+    ex:width 3922 .
+
+<http://example.com/shop/image/37610030039213> a ex:Image ;
+    ex:height 5825 ;
+    ex:product <http://example.com/shop/product/8180626194605> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08546.jpg?v=1752332818" ;
+    ex:width 3884 .
+
+<http://example.com/shop/image/37610030071981> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180626194605> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08738.jpg?v=1752332818" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37610030137517> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180626194605> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08430.jpg?v=1752332818" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37610030170285> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180626194605> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08366.jpg?v=1752332472" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37610030203053> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180626194605> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08748.jpg?v=1752332818" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37610030268589> a ex:Image ;
+    ex:height 5964 ;
+    ex:product <http://example.com/shop/product/8180626194605> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08582.jpg?v=1752332818" ;
+    ex:width 3976 .
+
+<http://example.com/shop/image/37610030432429> a ex:Image ;
+    ex:height 5876 ;
+    ex:product <http://example.com/shop/product/8180626194605> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08517.jpg?v=1752332818" ;
+    ex:width 3917 .
+
+<http://example.com/shop/image/37610090168493> a ex:Image ;
+    ex:height 1076 ;
+    ex:product <http://example.com/shop/product/8180626456749> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/Screenshot2024-05-23at2.37.47PM.png?v=1752334073" ;
+    ex:width 1166 .
+
+<http://example.com/shop/image/37610090234029> a ex:Image ;
+    ex:height 5964 ;
+    ex:product <http://example.com/shop/product/8180626456749> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08582_246cc6b5-753d-451c-aefd-ebe8d0c0e3f3.jpg?v=1752334077" ;
+    ex:width 3976 .
+
+<http://example.com/shop/image/37610090299565> a ex:Image ;
+    ex:height 5876 ;
+    ex:product <http://example.com/shop/product/8180626456749> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08531.jpg?v=1752334077" ;
+    ex:width 3917 .
+
+<http://example.com/shop/image/37610090365101> a ex:Image ;
+    ex:height 5991 ;
+    ex:product <http://example.com/shop/product/8180626456749> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08694_dba51391-e726-42ea-9feb-bb742eeae800.jpg?v=1752334077" ;
+    ex:width 3994 .
+
+<http://example.com/shop/image/37610090397869> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180626456749> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08418.jpg?v=1752334077" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37610090430637> a ex:Image ;
+    ex:height 5640 ;
+    ex:product <http://example.com/shop/product/8180626456749> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08520.jpg?v=1752334077" ;
+    ex:width 3759 .
+
+<http://example.com/shop/image/37610090463405> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180626456749> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08350.jpg?v=1752333813" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37610090496173> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180626456749> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08927.jpg?v=1752334077" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37610090528941> a ex:Image ;
+    ex:height 5876 ;
+    ex:product <http://example.com/shop/product/8180626456749> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08510_c37e818a-0dab-47bb-b160-327f522caf85.jpg?v=1752334077" ;
+    ex:width 3917 .
+
+<http://example.com/shop/image/37610090561709> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180626456749> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08738_06e8d0d5-b0ff-46b6-a0e6-7438a7c2966b.jpg?v=1752334077" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37610090594477> a ex:Image ;
+    ex:height 5825 ;
+    ex:product <http://example.com/shop/product/8180626456749> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08546_473866d1-640c-4bac-8212-c61180adbb8c.jpg?v=1752334077" ;
+    ex:width 3884 .
+
+<http://example.com/shop/image/37610090627245> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180626456749> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08748_8d22f14e-9e90-4bb9-af2f-b99fbfe2f749.jpg?v=1752334077" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37610240999597> a ex:Image ;
+    ex:height 5883 ;
+    ex:product <http://example.com/shop/product/8180626423981> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08496_9068d521-ecac-405a-b597-8015374bc397.jpg?v=1752335963" ;
+    ex:width 3922 .
+
+<http://example.com/shop/image/37610241097901> a ex:Image ;
+    ex:height 5876 ;
+    ex:product <http://example.com/shop/product/8180626423981> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08488.jpg?v=1752335963" ;
+    ex:width 3917 .
+
+<http://example.com/shop/image/37610241130669> a ex:Image ;
+    ex:height 5964 ;
+    ex:product <http://example.com/shop/product/8180626423981> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08584_e9d3b542-c4da-4c4a-a3a7-c35878fb92fa.jpg?v=1752335963" ;
+    ex:width 3976 .
+
+<http://example.com/shop/image/37610241163437> a ex:Image ;
+    ex:height 5964 ;
+    ex:product <http://example.com/shop/product/8180625768621>,
+        <http://example.com/shop/product/8180626423981> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08582_5572b959-a597-426b-8a1a-4b64a75a91e4.jpg?v=1752940514" ;
+    ex:width 3976 .
+
+<http://example.com/shop/image/37610241228973> a ex:Image ;
+    ex:height 5991 ;
+    ex:product <http://example.com/shop/product/8180626423981> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08694_0382c974-0dde-40e7-b0c7-951c65bd21cb.jpg?v=1752335963" ;
+    ex:width 3994 .
+
+<http://example.com/shop/image/37610241261741> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180626423981> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08738_079a4438-e95f-44f7-bc80-e41a36c02e13.jpg?v=1752335964" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37610241294509> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180626423981> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08371.jpg?v=1752335964" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37624717246637> a ex:Image ;
+    ex:height 5926 ;
+    ex:product <http://example.com/shop/product/8180626391213> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08857.jpg?v=1752481349" ;
+    ex:width 3951 .
+
+<http://example.com/shop/image/37624717279405> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180626391213> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08957.jpg?v=1752481349" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37624717312173> a ex:Image ;
+    ex:height 5324 ;
+    ex:product <http://example.com/shop/product/8180626391213> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08609.jpg?v=1752481349" ;
+    ex:width 3549 .
+
+<http://example.com/shop/image/37624717344941> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180626391213> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08957-22.jpg?v=1752481349" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37624717377709> a ex:Image ;
+    ex:height 5958 ;
+    ex:product <http://example.com/shop/product/8180626391213> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08818.jpg?v=1752481349" ;
+    ex:width 3972 .
+
+<http://example.com/shop/image/37624717410477> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180626391213> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08879.jpg?v=1752481349" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37624717443245> a ex:Image ;
+    ex:height 5895 ;
+    ex:product <http://example.com/shop/product/8180626391213> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08817.jpg?v=1752481349" ;
+    ex:width 3930 .
+
+<http://example.com/shop/image/37624717476013> a ex:Image ;
+    ex:height 5964 ;
+    ex:product <http://example.com/shop/product/8180626391213> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08584_77a59c36-1546-48f0-94c3-129e5ffc9be7.jpg?v=1752481349" ;
+    ex:width 3976 .
+
+<http://example.com/shop/image/37624717738157> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180626391213> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08778.jpg?v=1752481349" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37624717770925> a ex:Image ;
+    ex:height 5825 ;
+    ex:product <http://example.com/shop/product/8180626391213> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08546_3c302c1b-99e8-4976-bd0e-3b5d529819f0.jpg?v=1752481349" ;
+    ex:width 3884 .
+
+<http://example.com/shop/image/37624732319917> a ex:Image ;
+    ex:height 3179 ;
+    ex:product <http://example.com/shop/product/8180626292909>,
+        <http://example.com/shop/product/8251864416429> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08713.jpg?v=1752481859" ;
+    ex:width 3086 .
+
+<http://example.com/shop/image/37624732352685> a ex:Image ;
+    ex:height 4782 ;
+    ex:product <http://example.com/shop/product/8180626292909> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08694_49e48ffd-b810-4427-92bf-5ff38fc6bde2.jpg?v=1752481859" ;
+    ex:width 3571 .
+
+<http://example.com/shop/image/37624758927533> a ex:Image ;
+    ex:height 1404 ;
+    ex:product <http://example.com/shop/product/8180626292909>,
+        <http://example.com/shop/product/8251864416429> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/Screenshot_2024-05-22_at_3.10.16_PM.png?v=1752482598" ;
+    ex:width 1114 .
+
+<http://example.com/shop/image/37624758960301> a ex:Image ;
+    ex:height 1454 ;
+    ex:product <http://example.com/shop/product/8180626292909>,
+        <http://example.com/shop/product/8251864416429> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/Screenshot_2024-05-22_at_3.09.55_PM.png?v=1752482598" ;
+    ex:width 1150 .
+
+<http://example.com/shop/image/37624758993069> a ex:Image ;
+    ex:height 1448 ;
+    ex:product <http://example.com/shop/product/8180626292909>,
+        <http://example.com/shop/product/8251864416429> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/Screenshot_2024-05-22_at_3.09.46_PM.png?v=1752482599" ;
+    ex:width 1112 .
+
+<http://example.com/shop/image/37624759025837> a ex:Image ;
+    ex:height 1432 ;
+    ex:product <http://example.com/shop/product/8180626292909>,
+        <http://example.com/shop/product/8251864416429> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/Screenshot_2024-05-22_at_3.09.35_PM.png?v=1752482599" ;
+    ex:width 1100 .
+
+<http://example.com/shop/image/37624759058605> a ex:Image ;
+    ex:height 1370 ;
+    ex:product <http://example.com/shop/product/8180626292909>,
+        <http://example.com/shop/product/8251864416429> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/Screenshot_2024-05-22_at_3.10.24_PM.png?v=1752482599" ;
+    ex:width 1072 .
+
+<http://example.com/shop/image/37624772591789> a ex:Image ;
+    ex:height 1328 ;
+    ex:product <http://example.com/shop/product/8180626161837> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/WhatsAppImage2024-05-18at21.12.05.jpg?v=1752483090" ;
+    ex:width 1328 .
+
+<http://example.com/shop/image/37624772624557> a ex:Image ;
+    ex:height 5991 ;
+    ex:product <http://example.com/shop/product/8180626161837> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08694_8667411b-0ce9-472d-9b2b-064502f7c3b9.jpg?v=1752483090" ;
+    ex:width 3994 .
+
+<http://example.com/shop/image/37624772657325> a ex:Image ;
+    ex:height 5964 ;
+    ex:product <http://example.com/shop/product/8180625768621>,
+        <http://example.com/shop/product/8180626161837> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08584_19721a76-3d88-4d35-9aa0-2056a30a804d.jpg?v=1752940514" ;
+    ex:width 3976 .
+
+<http://example.com/shop/image/37624772690093> a ex:Image ;
+    ex:height 5825 ;
+    ex:product <http://example.com/shop/product/8180626161837> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08546_bca5d503-96a2-4a07-91ce-bbeb85386ce7.jpg?v=1752483090" ;
+    ex:width 3884 .
+
+<http://example.com/shop/image/37624772722861> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180626161837> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08342.jpg?v=1752482976" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37624772755629> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180626161837> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08789.jpg?v=1752483090" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37624772788397> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180626161837> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08738_3eed7d3a-40b7-41a1-b0e0-bfb2ef36b17e.jpg?v=1752483090" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37624772985005> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180626161837> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08406.jpg?v=1752483090" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37624773050541> a ex:Image ;
+    ex:height 5788 ;
+    ex:product <http://example.com/shop/product/8180626161837> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08824.jpg?v=1752483090" ;
+    ex:width 3859 .
+
+<http://example.com/shop/image/37624773148845> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180626161837> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08912.jpg?v=1752483090" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37624800772269> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08874.jpg?v=1752483765" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37624800837805> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08778_b03626de-072d-4653-aabc-8ed9ae03d4b2.jpg?v=1752483765" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37624800936109> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08960.jpg?v=1752483617" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37624801099949> a ex:Image ;
+    ex:height 5971 ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08848.jpg?v=1752483765" ;
+    ex:width 3981 .
+
+<http://example.com/shop/image/37624801132717> a ex:Image ;
+    ex:height 5825 ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08546_822c0fac-7b68-473f-bc26-355c56e7d6da.jpg?v=1752483765" ;
+    ex:width 3884 .
+
+<http://example.com/shop/image/37624935973037> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180626129069> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08738_7932342a-26df-486c-be95-02b192ad99dd.jpg?v=1752486522" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37624936005805> a ex:Image ;
+    ex:height 5904 ;
+    ex:product <http://example.com/shop/product/8180626129069> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08754.jpg?v=1752486522" ;
+    ex:width 3936 .
+
+<http://example.com/shop/image/37624936038573> a ex:Image ;
+    ex:height 5876 ;
+    ex:product <http://example.com/shop/product/8180626129069> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08483.jpg?v=1752486523" ;
+    ex:width 3917 .
+
+<http://example.com/shop/image/37624936071341> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180626129069> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08881.jpg?v=1752486497" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37624936104109> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180626129069> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08948.jpg?v=1752486522" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37624936300717> a ex:Image ;
+    ex:height 5991 ;
+    ex:product <http://example.com/shop/product/8180626129069> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08694_0cb49f5d-1b31-4683-9407-4540b434e96c.jpg?v=1752486523" ;
+    ex:width 3994 .
+
+<http://example.com/shop/image/37624946065581> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180626096301> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08378.jpg?v=1752486770" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37635832250541> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180626096301> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08748_b2f9700d-a2c2-426f-8465-8c5ec07b13cf.jpg?v=1752591709" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37635832348845> a ex:Image ;
+    ex:height 5876 ;
+    ex:product <http://example.com/shop/product/8180626096301> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08483_f1645f15-2997-4f90-a0c4-2f2ddd7cfce4.jpg?v=1752591709" ;
+    ex:width 3917 .
+
+<http://example.com/shop/image/37635832381613> a ex:Image ;
+    ex:height 5971 ;
+    ex:product <http://example.com/shop/product/8180626096301> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08829.jpg?v=1752591710" ;
+    ex:width 3981 .
+
+<http://example.com/shop/image/37635880190125> a ex:Image ;
+    ex:height 1328 ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/WhatsAppImage2024-05-18at21.12.05_91178f3d-cb20-4f01-9562-3641894d64b2.jpg?v=1752592403" ;
+    ex:width 1328 .
+
+<http://example.com/shop/image/37635880222893> a ex:Image ;
+    ex:height 5895 ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08817_4365f37b-8de9-47da-9e54-f25ac6cdf28f.jpg?v=1752592403" ;
+    ex:width 3930 .
+
+<http://example.com/shop/image/37635880255661> a ex:Image ;
+    ex:height 5958 ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08818_3944bd87-e96b-4043-8f3a-caac7290b547.jpg?v=1752592403" ;
+    ex:width 3972 .
+
+<http://example.com/shop/image/37635880288429> a ex:Image ;
+    ex:height 5876 ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08483_047e8174-8173-4902-8c59-2eec95dd48bf.jpg?v=1752592403" ;
+    ex:width 3917 .
+
+<http://example.com/shop/image/37635880353965> a ex:Image ;
+    ex:height 5324 ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08609_9a99220c-f72b-4ea0-a16e-314eb46df67c.jpg?v=1752592403" ;
+    ex:width 3549 .
+
+<http://example.com/shop/image/37635880386733> a ex:Image ;
+    ex:height 5640 ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08520_9da799bc-823f-4753-97fe-77509f60ad40.jpg?v=1752592403" ;
+    ex:width 3759 .
+
+<http://example.com/shop/image/37635880419501> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08345.jpg?v=1752592197" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37635880452269> a ex:Image ;
+    ex:height 5876 ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08531_25a4c7b1-d70a-4ff9-aba9-a982e71e0c85.jpg?v=1752592403" ;
+    ex:width 3917 .
+
+<http://example.com/shop/image/37635880485037> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08789_1a988488-e3d3-40da-9ac8-1538ab3a1f29.jpg?v=1752592403" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37635880517805> a ex:Image ;
+    ex:height 5825 ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08546_f192a19f-f47e-44ce-bcbc-769d8be5625e.jpg?v=1752592403" ;
+    ex:width 3884 .
+
+<http://example.com/shop/image/37635880550573> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08921.jpg?v=1752592403" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37635880583341> a ex:Image ;
+    ex:height 5991 ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08694_273999ce-c6e6-4e37-99c2-49d0b507ad5a.jpg?v=1752592403" ;
+    ex:width 3994 .
+
+<http://example.com/shop/image/37636055859373> a ex:Image ;
+    ex:height 5958 ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08818_c283ed88-93e5-4f21-8bb1-52fc9d843a1a.jpg?v=1752594035" ;
+    ex:width 3972 .
+
+<http://example.com/shop/image/37636055892141> a ex:Image ;
+    ex:height 5766 ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08771.jpg?v=1752594035" ;
+    ex:width 3843 .
+
+<http://example.com/shop/image/37636055924909> a ex:Image ;
+    ex:height 5825 ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08546_cc6599c2-d3a4-4d7f-ad4d-563596e6cd49.jpg?v=1752594035" ;
+    ex:width 3884 .
+
+<http://example.com/shop/image/37636055957677> a ex:Image ;
+    ex:height 5895 ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08817_065030d3-459e-4865-b263-729497e02e71.jpg?v=1752594035" ;
+    ex:width 3930 .
+
+<http://example.com/shop/image/37636055990445> a ex:Image ;
+    ex:height 5324 ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08609_0e138f65-f94b-414f-b531-45fbf749f349.jpg?v=1752594035" ;
+    ex:width 3549 .
+
+<http://example.com/shop/image/37636056023213> a ex:Image ;
+    ex:height 5991 ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08694_c6361c54-4b19-4ea9-bdcb-e4552824fe25.jpg?v=1752594035" ;
+    ex:width 3994 .
+
+<http://example.com/shop/image/37636056088749> a ex:Image ;
+    ex:height 5903 ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08884.jpg?v=1752594035" ;
+    ex:width 3935 .
+
+<http://example.com/shop/image/37636056121517> a ex:Image ;
+    ex:height 5964 ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08582_966a6117-aec3-4e11-a508-bca008504484.jpg?v=1752594035" ;
+    ex:width 3976 .
+
+<http://example.com/shop/image/37636056154285> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08930.jpg?v=1752594035" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37636056187053> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08822.jpg?v=1752594035" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37636148166829> a ex:Image ;
+    ex:height 5930 ;
+    ex:product <http://example.com/shop/product/8180625932461> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08836.jpg?v=1752594647" ;
+    ex:width 3953 .
+
+<http://example.com/shop/image/37636148232365> a ex:Image ;
+    ex:height 5825 ;
+    ex:product <http://example.com/shop/product/8180625932461> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08546_e0d0c6f2-89b3-486a-9d79-f3411f79cfee.jpg?v=1752594647" ;
+    ex:width 3884 .
+
+<http://example.com/shop/image/37636148265133> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180625932461> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08934.jpg?v=1752594426" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37636148297901> a ex:Image ;
+    ex:height 5991 ;
+    ex:product <http://example.com/shop/product/8180625932461>,
+        <http://example.com/shop/product/8251864416429> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08694_36e4a132-5252-46ff-ab91-9867ec02e61e.jpg?v=1752594647" ;
+    ex:width 3994 .
+
+<http://example.com/shop/image/37636148330669> a ex:Image ;
+    ex:height 5971 ;
+    ex:product <http://example.com/shop/product/8180625932461> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08840.jpg?v=1752594647" ;
+    ex:width 3981 .
+
+<http://example.com/shop/image/37636148363437> a ex:Image ;
+    ex:height 5903 ;
+    ex:product <http://example.com/shop/product/8180625932461> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08887.jpg?v=1752594647" ;
+    ex:width 3935 .
+
+<http://example.com/shop/image/37636148396205> a ex:Image ;
+    ex:height 5971 ;
+    ex:product <http://example.com/shop/product/8180625932461> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08843.jpg?v=1752594647" ;
+    ex:width 3981 .
+
+<http://example.com/shop/image/37636148658349> a ex:Image ;
+    ex:height 5876 ;
+    ex:product <http://example.com/shop/product/8180625932461> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08531_0348bb77-2c09-427c-b62a-92ce1f57b165.jpg?v=1752594647" ;
+    ex:width 3917 .
+
+<http://example.com/shop/image/37636148723885> a ex:Image ;
+    ex:height 5971 ;
+    ex:product <http://example.com/shop/product/8180625932461> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08848_f1245bec-f3bc-496a-b18d-eecf94943386.jpg?v=1752594429" ;
+    ex:width 3981 .
+
+<http://example.com/shop/image/37636190404781> a ex:Image ;
+    ex:height 5876 ;
+    ex:product <http://example.com/shop/product/8180625899693> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08531_fa3a16dc-99b8-4e53-8b4e-bd0a0645a966.jpg?v=1752595902" ;
+    ex:width 3917 .
+
+<http://example.com/shop/image/37636190503085> a ex:Image ;
+    ex:height 5971 ;
+    ex:product <http://example.com/shop/product/8180625899693> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08840_fab2e4eb-6f0e-4d97-83d7-75239366be71.jpg?v=1752595902" ;
+    ex:width 3981 .
+
+<http://example.com/shop/image/37636190535853> a ex:Image ;
+    ex:height 5899 ;
+    ex:product <http://example.com/shop/product/8180625899693> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08447.jpg?v=1752595902" ;
+    ex:width 3933 .
+
+<http://example.com/shop/image/37636190568621> a ex:Image ;
+    ex:height 5971 ;
+    ex:product <http://example.com/shop/product/8180625899693> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08843_e954c679-e0b5-4529-8567-df5e4287c089.jpg?v=1752595902" ;
+    ex:width 3981 .
+
+<http://example.com/shop/image/37636190601389> a ex:Image ;
+    ex:height 5825 ;
+    ex:product <http://example.com/shop/product/8180625899693> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08546_62c1775d-a489-4902-9f19-48e29c494d42.jpg?v=1752595902" ;
+    ex:width 3884 .
+
+<http://example.com/shop/image/37636190666925> a ex:Image ;
+    ex:height 5930 ;
+    ex:product <http://example.com/shop/product/8180625899693> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08836_a24f61c2-cdf2-4bc2-9e3e-4b9b8c02b81f.jpg?v=1752595902" ;
+    ex:width 3953 .
+
+<http://example.com/shop/image/37636190797997> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180625899693> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08951-2.jpg?v=1752595902" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/37636362666157> a ex:Image ;
+    ex:height 2618 ;
+    ex:product <http://example.com/shop/product/8180625866925> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08541_33759539-9d39-4bdf-ae16-b92e6dc46700.jpg?v=1752596065" ;
+    ex:width 3208 .
+
+<http://example.com/shop/image/37636362731693> a ex:Image ;
+    ex:height 5825 ;
+    ex:product <http://example.com/shop/product/8180625866925> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08546_d3380ae7-2488-4158-aba1-65702ba8cef6.jpg?v=1752596065" ;
+    ex:width 3884 .
+
+<http://example.com/shop/image/37670274269357> a ex:Image ;
+    ex:height 2000 ;
+    ex:product <http://example.com/shop/product/8180628619437> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A1157.jpg?v=1752930100" ;
+    ex:width 3000 .
+
+<http://example.com/shop/image/37670274334893> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628619437> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A1194.jpg?v=1752930101" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/37670274629805> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628619437> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A1154.jpg?v=1752930110" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/37670274662573> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628619437> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A1202.jpg?v=1752930110" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/37670274760877> a ex:Image ;
+    ex:height 2000 ;
+    ex:product <http://example.com/shop/product/8180628619437> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A1156.jpg?v=1752930111" ;
+    ex:width 3000 .
+
+<http://example.com/shop/image/37953979416749> a ex:Image ;
+    ex:height 322 ;
+    ex:product <http://example.com/shop/product/8291006415021> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/e90a2a_c3de803545f340df9dd4aa88a72e0718_mv2.avif?v=1755840253" ;
+    ex:width 484 .
+
+<http://example.com/shop/image/38027336646829> a ex:Image ;
+    ex:height 5766 ;
+    ex:product <http://example.com/shop/product/8180625735853> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08771_1a4542bf-ec4b-4e14-9d91-017dc43572ba.jpg?v=1757088794" ;
+    ex:width 3843 .
+
+<http://example.com/shop/image/38027336679597> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180625735853> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08778_33c9071c-e851-4485-b72e-b68cacece55f.jpg?v=1757088798" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/38027339858093> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180625670317> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08789_568671f4-bd00-4817-a0b2-24a275756586.jpg?v=1757089101" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/38027339890861> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180625670317> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08779.jpg?v=1757089101" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/38066974359725> a ex:Image ;
+    ex:height 5904 ;
+    ex:product <http://example.com/shop/product/8180625637549> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08754_60ceb44e-db3c-48f9-a914-fef8790c5d77.jpg?v=1757676955" ;
+    ex:width 3936 .
+
+<http://example.com/shop/image/38066974392493> a ex:Image ;
+    ex:height 5803 ;
+    ex:product <http://example.com/shop/product/8180625637549> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08765.jpg?v=1757676955" ;
+    ex:width 3868 .
+
+<http://example.com/shop/image/38066982387885> a ex:Image ;
+    ex:height 5640 ;
+    ex:product <http://example.com/shop/product/8180625572013> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08520_3f3f89d0-18a6-4da7-83c0-32d16649158e.jpg?v=1757677551" ;
+    ex:width 3759 .
+
+<http://example.com/shop/image/38066982420653> a ex:Image ;
+    ex:height 5876 ;
+    ex:product <http://example.com/shop/product/8180625572013> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AIP08531_733011f8-5bd4-4d06-b399-d72bc1434b15.jpg?v=1757677550" ;
+    ex:width 3917 .
+
+<http://example.com/shop/image/38072137154733> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AMT00063.jpg?v=1757776237" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/38072138137773> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AMT00199.jpg?v=1757776271" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/38072139940013> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AMT09785.jpg?v=1757776308" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/38072140955821> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AMT09526.jpg?v=1757776348" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/38072142528685> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AMT06599_74d0ea90-d7e7-465a-ad5b-7063f7c2fe76.jpg?v=1757776386" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/38072144396461> a ex:Image ;
+    ex:height 6000 ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AMT07100.jpg?v=1757776453" ;
+    ex:width 4000 .
+
+<http://example.com/shop/image/38072146297005> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AMT09492_c57927b6-6419-48bc-993d-baaf15e7f33f.jpg?v=1757776517" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/38072148263085> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AMT09680_06b3c951-77d5-4c53-92b9-33940706497e.jpg?v=1757776554" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/38072149606573> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/202A1037.jpg?v=1757776589" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/38072150687917> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AMT09973.jpg?v=1757776618" ;
+    ex:width 2000 .
+
+<http://example.com/shop/image/38072151572653> a ex:Image ;
+    ex:height 3000 ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:src "https://cdn.shopify.com/s/files/1/0704/7856/1453/files/AMT09973_5ba2b9b2-96ba-49cf-aa28-5cc6cdf594cd.jpg?v=1757776643" ;
+    ex:width 2000 .
+
+<http://example.com/shop/option/8180625440941/1> a ex:Option ;
+    ex:hasValue "Default Title" ;
+    ex:name "Title" ;
+    ex:position 1 ;
+    ex:product <http://example.com/shop/product/8180625440941> .
+
+<http://example.com/shop/option/8180625473709/1> a ex:Option ;
+    ex:hasValue "Default Title" ;
+    ex:name "Title" ;
+    ex:position 1 ;
+    ex:product <http://example.com/shop/product/8180625473709> .
+
+<http://example.com/shop/option/8180625539245/1> a ex:Option ;
+    ex:hasValue "Default Title" ;
+    ex:name "Title" ;
+    ex:position 1 ;
+    ex:product <http://example.com/shop/product/8180625539245> .
+
+<http://example.com/shop/option/8180625572013/1> a ex:Option ;
+    ex:hasValue "Default Title" ;
+    ex:name "Title" ;
+    ex:position 1 ;
+    ex:product <http://example.com/shop/product/8180625572013> .
+
+<http://example.com/shop/option/8180625637549/1> a ex:Option ;
+    ex:hasValue "L",
+        "M",
+        "S",
+        "XL",
+        "XS",
+        "XXL" ;
+    ex:name "Size" ;
+    ex:position 1 ;
+    ex:product <http://example.com/shop/product/8180625637549> .
+
+<http://example.com/shop/option/8180625670317/1> a ex:Option ;
+    ex:hasValue "L",
+        "M",
+        "S",
+        "XL",
+        "XS",
+        "XXL" ;
+    ex:name "Size" ;
+    ex:position 1 ;
+    ex:product <http://example.com/shop/product/8180625670317> .
+
+<http://example.com/shop/option/8180625735853/1> a ex:Option ;
+    ex:hasValue "2XL",
+        "L",
+        "M",
+        "S",
+        "XL",
+        "XS" ;
+    ex:name "Size" ;
+    ex:position 1 ;
+    ex:product <http://example.com/shop/product/8180625735853> .
+
+<http://example.com/shop/option/8180625768621/1> a ex:Option ;
+    ex:hasValue "Default Title" ;
+    ex:name "Title" ;
+    ex:position 1 ;
+    ex:product <http://example.com/shop/product/8180625768621> .
+
+<http://example.com/shop/option/8180625866925/1> a ex:Option ;
+    ex:hasValue "Default Title" ;
+    ex:name "Title" ;
+    ex:position 1 ;
+    ex:product <http://example.com/shop/product/8180625866925> .
+
+<http://example.com/shop/option/8180625899693/1> a ex:Option ;
+    ex:hasValue "L",
+        "M",
+        "XL" ;
+    ex:name "Size of the Maternity & Nursing Gown" ;
+    ex:position 1 ;
+    ex:product <http://example.com/shop/product/8180625899693> .
+
+<http://example.com/shop/option/8180625932461/1> a ex:Option ;
+    ex:hasValue "L",
+        "M",
+        "XL" ;
+    ex:name "Size for Maternity & Nursing Gown" ;
+    ex:position 1 ;
+    ex:product <http://example.com/shop/product/8180625932461> .
+
+<http://example.com/shop/option/8180625932461/2> a ex:Option ;
+    ex:hasValue "L",
+        "M",
+        "S",
+        "XL" ;
+    ex:name "Size for Nursing Bra" ;
+    ex:position 2 ;
+    ex:product <http://example.com/shop/product/8180625932461> .
+
+<http://example.com/shop/option/8180625965229/1> a ex:Option ;
+    ex:hasValue "L",
+        "M",
+        "XL" ;
+    ex:name "Size for Maternity & Nursing Gown" ;
+    ex:position 1 ;
+    ex:product <http://example.com/shop/product/8180625965229> .
+
+<http://example.com/shop/option/8180625965229/2> a ex:Option ;
+    ex:hasValue "L",
+        "M",
+        "S",
+        "XL",
+        "XS",
+        "XXL" ;
+    ex:name "Size for Disposable Underwear" ;
+    ex:position 2 ;
+    ex:product <http://example.com/shop/product/8180625965229> .
+
+<http://example.com/shop/option/8180625965229/3> a ex:Option ;
+    ex:hasValue "L",
+        "M",
+        "S",
+        "XL" ;
+    ex:name "Size for Abdominal Binder" ;
+    ex:position 3 ;
+    ex:product <http://example.com/shop/product/8180625965229> .
+
+<http://example.com/shop/option/8180626030765/1> a ex:Option ;
+    ex:hasValue "L",
+        "M",
+        "XL" ;
+    ex:name "Size for the Maternity & Nursing Gown " ;
+    ex:position 1 ;
+    ex:product <http://example.com/shop/product/8180626030765> .
+
+<http://example.com/shop/option/8180626030765/2> a ex:Option ;
+    ex:hasValue "L",
+        "M",
+        "S",
+        "XL",
+        "XS",
+        "XXL" ;
+    ex:name "Size for the Disposable Underwear" ;
+    ex:position 2 ;
+    ex:product <http://example.com/shop/product/8180626030765> .
+
+<http://example.com/shop/option/8180626030765/3> a ex:Option ;
+    ex:hasValue "L",
+        "M",
+        "S",
+        "XL" ;
+    ex:name "Size for the Binder" ;
+    ex:position 3 ;
+    ex:product <http://example.com/shop/product/8180626030765> .
+
+<http://example.com/shop/option/8180626096301/1> a ex:Option ;
+    ex:hasValue "L",
+        "M",
+        "XL" ;
+    ex:name "Size for the Maternity & Nursing Wear" ;
+    ex:position 1 ;
+    ex:product <http://example.com/shop/product/8180626096301> .
+
+<http://example.com/shop/option/8180626129069/1> a ex:Option ;
+    ex:hasValue "L",
+        "M",
+        "XL" ;
+    ex:name "Size for Maternity & Nursing Wear" ;
+    ex:position 1 ;
+    ex:product <http://example.com/shop/product/8180626129069> .
+
+<http://example.com/shop/option/8180626161837/1> a ex:Option ;
+    ex:hasValue "L",
+        "M",
+        "XL" ;
+    ex:name "Size for Maternity & Nursing Gown" ;
+    ex:position 1 ;
+    ex:product <http://example.com/shop/product/8180626161837> .
+
+<http://example.com/shop/option/8180626161837/2> a ex:Option ;
+    ex:hasValue "L",
+        "M",
+        "S",
+        "XL",
+        "XS",
+        "XXL" ;
+    ex:name "Size for Disposable Underwear" ;
+    ex:position 2 ;
+    ex:product <http://example.com/shop/product/8180626161837> .
+
+<http://example.com/shop/option/8180626194605/1> a ex:Option ;
+    ex:hasValue "L",
+        "M",
+        "XL" ;
+    ex:name "Size for Maternity & Feeding Gown" ;
+    ex:position 1 ;
+    ex:product <http://example.com/shop/product/8180626194605> .
+
+<http://example.com/shop/option/8180626292909/1> a ex:Option ;
+    ex:hasValue "Default Title" ;
+    ex:name "Title" ;
+    ex:position 1 ;
+    ex:product <http://example.com/shop/product/8180626292909> .
+
+<http://example.com/shop/option/8180626325677/1> a ex:Option ;
+    ex:hasValue "L",
+        "M",
+        "S",
+        "XL",
+        "XS",
+        "XXL" ;
+    ex:name "Size for Disposable Underwear" ;
+    ex:position 1 ;
+    ex:product <http://example.com/shop/product/8180626325677> .
+
+<http://example.com/shop/option/8180626325677/2> a ex:Option ;
+    ex:hasValue "L",
+        "M",
+        "S",
+        "XL",
+        "XS" ;
+    ex:name "Size For Nursing Bra" ;
+    ex:position 2 ;
+    ex:product <http://example.com/shop/product/8180626325677> .
+
+<http://example.com/shop/option/8180626391213/1> a ex:Option ;
+    ex:hasValue "L",
+        "M",
+        "S",
+        "XL",
+        "XS",
+        "XXL" ;
+    ex:name "Size for Disposable Underwear " ;
+    ex:position 1 ;
+    ex:product <http://example.com/shop/product/8180626391213> .
+
+<http://example.com/shop/option/8180626423981/1> a ex:Option ;
+    ex:hasValue "L",
+        "M",
+        "XL" ;
+    ex:name "Size for Maternity & Feeding Gown" ;
+    ex:position 1 ;
+    ex:product <http://example.com/shop/product/8180626423981> .
+
+<http://example.com/shop/option/8180626456749/1> a ex:Option ;
+    ex:hasValue "L",
+        "M",
+        "XL" ;
+    ex:name "Size for Maternity & Feeding Gown" ;
+    ex:position 1 ;
+    ex:product <http://example.com/shop/product/8180626456749> .
+
+<http://example.com/shop/option/8180628029613/1> a ex:Option ;
+    ex:hasValue "L",
+        "M",
+        "XL" ;
+    ex:name "Size" ;
+    ex:position 1 ;
+    ex:product <http://example.com/shop/product/8180628029613> .
+
+<http://example.com/shop/option/8180628029613/2> a ex:Option ;
+    ex:hasValue "Dark Peach",
+        "Light Peach Sleeveless",
+        "Navy Blue",
+        "Orange",
+        "Pink",
+        "Pistachio Green Sleeveless",
+        "Red",
+        "Sky Blue",
+        "Teal Green",
+        "White Sleeveless",
+        "Yellow" ;
+    ex:name "Color" ;
+    ex:position 2 ;
+    ex:product <http://example.com/shop/product/8180628029613> .
+
+<http://example.com/shop/option/8180628062381/1> a ex:Option ;
+    ex:hasValue "L",
+        "M",
+        "XL" ;
+    ex:name "Size" ;
+    ex:position 1 ;
+    ex:product <http://example.com/shop/product/8180628062381> .
+
+<http://example.com/shop/option/8180628062381/2> a ex:Option ;
+    ex:hasValue "Cornflower blue",
+        "Light Peach",
+        "Peach",
+        "Pink",
+        "Pistachio Green",
+        "Red",
+        "Sky Blue",
+        "Teal Green",
+        "White",
+        "Yellow" ;
+    ex:name "Color" ;
+    ex:position 2 ;
+    ex:product <http://example.com/shop/product/8180628062381> .
+
+<http://example.com/shop/option/8180628258989/1> a ex:Option ;
+    ex:hasValue "L",
+        "M",
+        "XL" ;
+    ex:name "Size" ;
+    ex:position 1 ;
+    ex:product <http://example.com/shop/product/8180628258989> .
+
+<http://example.com/shop/option/8180628258989/2> a ex:Option ;
+    ex:hasValue "Light Peach",
+        "Peach",
+        "Pink",
+        "Sky Blue",
+        "White",
+        "Yellow" ;
+    ex:name "Color" ;
+    ex:position 2 ;
+    ex:product <http://example.com/shop/product/8180628258989> .
+
+<http://example.com/shop/option/8180628422829/1> a ex:Option ;
+    ex:hasValue "L",
+        "M",
+        "XL" ;
+    ex:name "Size" ;
+    ex:position 1 ;
+    ex:product <http://example.com/shop/product/8180628422829> .
+
+<http://example.com/shop/option/8180628619437/1> a ex:Option ;
+    ex:hasValue "L",
+        "M",
+        "XL" ;
+    ex:name "Size" ;
+    ex:position 1 ;
+    ex:product <http://example.com/shop/product/8180628619437> .
+
+<http://example.com/shop/option/8180628619437/2> a ex:Option ;
+    ex:hasValue "Light Peach",
+        "Powder Blue",
+        "White" ;
+    ex:name "Color" ;
+    ex:position 2 ;
+    ex:product <http://example.com/shop/product/8180628619437> .
+
+<http://example.com/shop/option/8180628652205/1> a ex:Option ;
+    ex:hasValue "L",
+        "M",
+        "XL" ;
+    ex:name "Size" ;
+    ex:position 1 ;
+    ex:product <http://example.com/shop/product/8180628652205> .
+
+<http://example.com/shop/option/8180628652205/2> a ex:Option ;
+    ex:hasValue "White" ;
+    ex:name "Color" ;
+    ex:position 2 ;
+    ex:product <http://example.com/shop/product/8180628652205> .
+
+<http://example.com/shop/option/8251864416429/1> a ex:Option ;
+    ex:hasValue "Default Title" ;
+    ex:name "Title" ;
+    ex:position 1 ;
+    ex:product <http://example.com/shop/product/8251864416429> .
+
+<http://example.com/shop/option/8291006415021/1> a ex:Option ;
+    ex:hasValue "₹1000.00",
+        "₹10000",
+        "₹2500.00",
+        "₹500.00",
+        "₹5000.00" ;
+    ex:name "Denominations" ;
+    ex:position 1 ;
+    ex:product <http://example.com/shop/product/8291006415021> .
+
+<http://example.com/shop/variant/44455134757037> a ex:Variant ;
+    ex:available false ;
+    ex:price "1299.00" ;
+    ex:product <http://example.com/shop/product/8180625440941> ;
+    ex:title "Default Title" .
+
+<http://example.com/shop/variant/44455134822573> a ex:Variant ;
+    ex:available false ;
+    ex:price "1299.00" ;
+    ex:product <http://example.com/shop/product/8180625473709> ;
+    ex:title "Default Title" .
+
+<http://example.com/shop/variant/44455134855341> a ex:Variant ;
+    ex:available false ;
+    ex:price "1299.00" ;
+    ex:product <http://example.com/shop/product/8180625539245> ;
+    ex:title "Default Title" .
+
+<http://example.com/shop/variant/44455134888109> a ex:Variant ;
+    ex:available true ;
+    ex:price "599.00" ;
+    ex:product <http://example.com/shop/product/8180625572013> ;
+    ex:title "Default Title" .
+
+<http://example.com/shop/variant/44455135051949> a ex:Variant ;
+    ex:available true ;
+    ex:price "500.00" ;
+    ex:product <http://example.com/shop/product/8180625768621> ;
+    ex:title "Default Title" .
+
+<http://example.com/shop/variant/44455135150253> a ex:Variant ;
+    ex:available true ;
+    ex:price "440.00" ;
+    ex:product <http://example.com/shop/product/8180625866925> ;
+    ex:title "Default Title" .
+
+<http://example.com/shop/variant/44455135641773> a ex:Variant ;
+    ex:available true ;
+    ex:price "899.00" ;
+    ex:product <http://example.com/shop/product/8180626292909> ;
+    ex:title "Default Title" .
+
+<http://example.com/shop/variant/44455185612973> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628652205> ;
+    ex:title "M / White" .
+
+<http://example.com/shop/variant/44455185645741> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628652205> ;
+    ex:title "L / White" .
+
+<http://example.com/shop/variant/44455185678509> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628652205> ;
+    ex:title "XL / White" .
+
+<http://example.com/shop/variant/44455256162477> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628422829> ;
+    ex:title "M" .
+
+<http://example.com/shop/variant/44455256195245> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628422829> ;
+    ex:title "L" .
+
+<http://example.com/shop/variant/44455256228013> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628422829> ;
+    ex:title "XL" .
+
+<http://example.com/shop/variant/44455258292397> a ex:Variant ;
+    ex:available false ;
+    ex:price "799.00" ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:title "XL / Yellow" .
+
+<http://example.com/shop/variant/44455258325165> a ex:Variant ;
+    ex:available false ;
+    ex:price "799.00" ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:title "L / Yellow" .
+
+<http://example.com/shop/variant/44455258357933> a ex:Variant ;
+    ex:available false ;
+    ex:price "799.00" ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:title "M / Yellow" .
+
+<http://example.com/shop/variant/44597336146093> a ex:Variant ;
+    ex:available true ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:title "M / Yellow" .
+
+<http://example.com/shop/variant/44597336178861> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:title "L / Yellow" .
+
+<http://example.com/shop/variant/44597336211629> a ex:Variant ;
+    ex:available true ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:title "XL / Yellow" .
+
+<http://example.com/shop/variant/44620739149997> a ex:Variant ;
+    ex:available true ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "L / Yellow" .
+
+<http://example.com/shop/variant/44620739182765> a ex:Variant ;
+    ex:available true ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "M / Yellow" .
+
+<http://example.com/shop/variant/44620739215533> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "XL / Yellow" .
+
+<http://example.com/shop/variant/44678806405293> a ex:Variant ;
+    ex:available true ;
+    ex:price "4399.00" ;
+    ex:product <http://example.com/shop/product/8180626194605> ;
+    ex:title "M" .
+
+<http://example.com/shop/variant/44678806438061> a ex:Variant ;
+    ex:available true ;
+    ex:price "4399.00" ;
+    ex:product <http://example.com/shop/product/8180626194605> ;
+    ex:title "L" .
+
+<http://example.com/shop/variant/44678806470829> a ex:Variant ;
+    ex:available true ;
+    ex:price "4399.00" ;
+    ex:product <http://example.com/shop/product/8180626194605> ;
+    ex:title "XL" .
+
+<http://example.com/shop/variant/44678822527149> a ex:Variant ;
+    ex:available true ;
+    ex:price "4349.00" ;
+    ex:product <http://example.com/shop/product/8180626456749> ;
+    ex:title "M" .
+
+<http://example.com/shop/variant/44678822559917> a ex:Variant ;
+    ex:available true ;
+    ex:price "4349.00" ;
+    ex:product <http://example.com/shop/product/8180626456749> ;
+    ex:title "L" .
+
+<http://example.com/shop/variant/44678822592685> a ex:Variant ;
+    ex:available true ;
+    ex:price "4349.00" ;
+    ex:product <http://example.com/shop/product/8180626456749> ;
+    ex:title "XL" .
+
+<http://example.com/shop/variant/44692419903661> a ex:Variant ;
+    ex:available true ;
+    ex:price "4299.00" ;
+    ex:product <http://example.com/shop/product/8180626423981> ;
+    ex:title "M" .
+
+<http://example.com/shop/variant/44692419936429> a ex:Variant ;
+    ex:available true ;
+    ex:price "4299.00" ;
+    ex:product <http://example.com/shop/product/8180626423981> ;
+    ex:title "L" .
+
+<http://example.com/shop/variant/44692419969197> a ex:Variant ;
+    ex:available true ;
+    ex:price "4299.00" ;
+    ex:product <http://example.com/shop/product/8180626423981> ;
+    ex:title "XL" .
+
+<http://example.com/shop/variant/44692433633453> a ex:Variant ;
+    ex:available true ;
+    ex:price "2649.00" ;
+    ex:product <http://example.com/shop/product/8180626391213> ;
+    ex:title "S" .
+
+<http://example.com/shop/variant/44692433666221> a ex:Variant ;
+    ex:available true ;
+    ex:price "2649.00" ;
+    ex:product <http://example.com/shop/product/8180626391213> ;
+    ex:title "M" .
+
+<http://example.com/shop/variant/44692433698989> a ex:Variant ;
+    ex:available true ;
+    ex:price "2649.00" ;
+    ex:product <http://example.com/shop/product/8180626391213> ;
+    ex:title "L" .
+
+<http://example.com/shop/variant/44692433731757> a ex:Variant ;
+    ex:available true ;
+    ex:price "2649.00" ;
+    ex:product <http://example.com/shop/product/8180626391213> ;
+    ex:title "XL" .
+
+<http://example.com/shop/variant/44692433764525> a ex:Variant ;
+    ex:available true ;
+    ex:price "2649.00" ;
+    ex:product <http://example.com/shop/product/8180626391213> ;
+    ex:title "XXL" .
+
+<http://example.com/shop/variant/44692462928045> a ex:Variant ;
+    ex:available true ;
+    ex:price "5599.00" ;
+    ex:product <http://example.com/shop/product/8180626161837> ;
+    ex:title "M / XS" .
+
+<http://example.com/shop/variant/44692462960813> a ex:Variant ;
+    ex:available true ;
+    ex:price "5599.00" ;
+    ex:product <http://example.com/shop/product/8180626161837> ;
+    ex:title "M / S" .
+
+<http://example.com/shop/variant/44692462993581> a ex:Variant ;
+    ex:available true ;
+    ex:price "5599.00" ;
+    ex:product <http://example.com/shop/product/8180626161837> ;
+    ex:title "M / M" .
+
+<http://example.com/shop/variant/44692463026349> a ex:Variant ;
+    ex:available true ;
+    ex:price "5599.00" ;
+    ex:product <http://example.com/shop/product/8180626161837> ;
+    ex:title "M / L" .
+
+<http://example.com/shop/variant/44692463059117> a ex:Variant ;
+    ex:available true ;
+    ex:price "5599.00" ;
+    ex:product <http://example.com/shop/product/8180626161837> ;
+    ex:title "M / XL" .
+
+<http://example.com/shop/variant/44692463091885> a ex:Variant ;
+    ex:available true ;
+    ex:price "5599.00" ;
+    ex:product <http://example.com/shop/product/8180626161837> ;
+    ex:title "M / XXL" .
+
+<http://example.com/shop/variant/44692463124653> a ex:Variant ;
+    ex:available true ;
+    ex:price "5599.00" ;
+    ex:product <http://example.com/shop/product/8180626161837> ;
+    ex:title "L / XS" .
+
+<http://example.com/shop/variant/44692463157421> a ex:Variant ;
+    ex:available true ;
+    ex:price "5599.00" ;
+    ex:product <http://example.com/shop/product/8180626161837> ;
+    ex:title "L / S" .
+
+<http://example.com/shop/variant/44692463190189> a ex:Variant ;
+    ex:available true ;
+    ex:price "5599.00" ;
+    ex:product <http://example.com/shop/product/8180626161837> ;
+    ex:title "L / M" .
+
+<http://example.com/shop/variant/44692463222957> a ex:Variant ;
+    ex:available true ;
+    ex:price "5599.00" ;
+    ex:product <http://example.com/shop/product/8180626161837> ;
+    ex:title "L / L" .
+
+<http://example.com/shop/variant/44692463255725> a ex:Variant ;
+    ex:available true ;
+    ex:price "5599.00" ;
+    ex:product <http://example.com/shop/product/8180626161837> ;
+    ex:title "L / XL" .
+
+<http://example.com/shop/variant/44692463288493> a ex:Variant ;
+    ex:available true ;
+    ex:price "5599.00" ;
+    ex:product <http://example.com/shop/product/8180626161837> ;
+    ex:title "L / XXL" .
+
+<http://example.com/shop/variant/44692463321261> a ex:Variant ;
+    ex:available true ;
+    ex:price "5599.00" ;
+    ex:product <http://example.com/shop/product/8180626161837> ;
+    ex:title "XL / XS" .
+
+<http://example.com/shop/variant/44692463354029> a ex:Variant ;
+    ex:available true ;
+    ex:price "5599.00" ;
+    ex:product <http://example.com/shop/product/8180626161837> ;
+    ex:title "XL / S" .
+
+<http://example.com/shop/variant/44692463386797> a ex:Variant ;
+    ex:available true ;
+    ex:price "5599.00" ;
+    ex:product <http://example.com/shop/product/8180626161837> ;
+    ex:title "XL / M" .
+
+<http://example.com/shop/variant/44692463419565> a ex:Variant ;
+    ex:available true ;
+    ex:price "5599.00" ;
+    ex:product <http://example.com/shop/product/8180626161837> ;
+    ex:title "XL / L" .
+
+<http://example.com/shop/variant/44692463452333> a ex:Variant ;
+    ex:available true ;
+    ex:price "5599.00" ;
+    ex:product <http://example.com/shop/product/8180626161837> ;
+    ex:title "XL / XL" .
+
+<http://example.com/shop/variant/44692463485101> a ex:Variant ;
+    ex:available true ;
+    ex:price "5599.00" ;
+    ex:product <http://example.com/shop/product/8180626161837> ;
+    ex:title "XL / XXL" .
+
+<http://example.com/shop/variant/44692463943853> a ex:Variant ;
+    ex:available true ;
+    ex:price "2649.00" ;
+    ex:product <http://example.com/shop/product/8180626391213> ;
+    ex:title "XS" .
+
+<http://example.com/shop/variant/44692478918829> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:title "XS / XS" .
+
+<http://example.com/shop/variant/44692478951597> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:title "XS / S" .
+
+<http://example.com/shop/variant/44692478984365> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:title "XS / M" .
+
+<http://example.com/shop/variant/44692479017133> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:title "XS / L" .
+
+<http://example.com/shop/variant/44692479049901> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:title "XS / XL" .
+
+<http://example.com/shop/variant/44692479082669> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:title "S / XS" .
+
+<http://example.com/shop/variant/44692479115437> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:title "S / S" .
+
+<http://example.com/shop/variant/44692479148205> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:title "S / M" .
+
+<http://example.com/shop/variant/44692479180973> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:title "S / L" .
+
+<http://example.com/shop/variant/44692479213741> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:title "S / XL" .
+
+<http://example.com/shop/variant/44692479246509> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:title "M / XS" .
+
+<http://example.com/shop/variant/44692479279277> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:title "M / S" .
+
+<http://example.com/shop/variant/44692479312045> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:title "M / M" .
+
+<http://example.com/shop/variant/44692479344813> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:title "M / L" .
+
+<http://example.com/shop/variant/44692479377581> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:title "M / XL" .
+
+<http://example.com/shop/variant/44692479410349> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:title "L / XS" .
+
+<http://example.com/shop/variant/44692479443117> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:title "L / S" .
+
+<http://example.com/shop/variant/44692479475885> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:title "L / M" .
+
+<http://example.com/shop/variant/44692479508653> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:title "L / L" .
+
+<http://example.com/shop/variant/44692479541421> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:title "L / XL" .
+
+<http://example.com/shop/variant/44692479574189> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:title "XL / XS" .
+
+<http://example.com/shop/variant/44692479606957> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:title "XL / S" .
+
+<http://example.com/shop/variant/44692479639725> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:title "XL / M" .
+
+<http://example.com/shop/variant/44692479672493> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:title "XL / L" .
+
+<http://example.com/shop/variant/44692479705261> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:title "XL / XL" .
+
+<http://example.com/shop/variant/44692479738029> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:title "XXL / XS" .
+
+<http://example.com/shop/variant/44692479770797> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:title "XXL / S" .
+
+<http://example.com/shop/variant/44692479803565> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:title "XXL / M" .
+
+<http://example.com/shop/variant/44692479836333> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:title "XXL / L" .
+
+<http://example.com/shop/variant/44692479869101> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180626325677> ;
+    ex:title "XXL / XL" .
+
+<http://example.com/shop/variant/44692563001517> a ex:Variant ;
+    ex:available true ;
+    ex:price "3849.00" ;
+    ex:product <http://example.com/shop/product/8180626129069> ;
+    ex:title "M" .
+
+<http://example.com/shop/variant/44692563034285> a ex:Variant ;
+    ex:available true ;
+    ex:price "3849.00" ;
+    ex:product <http://example.com/shop/product/8180626129069> ;
+    ex:title "L" .
+
+<http://example.com/shop/variant/44692563067053> a ex:Variant ;
+    ex:available true ;
+    ex:price "3849.00" ;
+    ex:product <http://example.com/shop/product/8180626129069> ;
+    ex:title "XL" .
+
+<http://example.com/shop/variant/44696452235437> a ex:Variant ;
+    ex:available true ;
+    ex:price "3799.00" ;
+    ex:product <http://example.com/shop/product/8180626096301> ;
+    ex:title "M" .
+
+<http://example.com/shop/variant/44696452268205> a ex:Variant ;
+    ex:available true ;
+    ex:price "3799.00" ;
+    ex:product <http://example.com/shop/product/8180626096301> ;
+    ex:title "L" .
+
+<http://example.com/shop/variant/44696452300973> a ex:Variant ;
+    ex:available true ;
+    ex:price "3799.00" ;
+    ex:product <http://example.com/shop/product/8180626096301> ;
+    ex:title "XL" .
+
+<http://example.com/shop/variant/44696461377709> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "M / XS / S" .
+
+<http://example.com/shop/variant/44696461410477> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "L / XS / S" .
+
+<http://example.com/shop/variant/44696461443245> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "XL / XS / S" .
+
+<http://example.com/shop/variant/44696466686125> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "M / XS / M" .
+
+<http://example.com/shop/variant/44696466718893> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "M / XS / L" .
+
+<http://example.com/shop/variant/44696466751661> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "M / XS / XL" .
+
+<http://example.com/shop/variant/44696466784429> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "M / S / S" .
+
+<http://example.com/shop/variant/44696466817197> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "M / S / M" .
+
+<http://example.com/shop/variant/44696466849965> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "M / S / L" .
+
+<http://example.com/shop/variant/44696466882733> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "M / S / XL" .
+
+<http://example.com/shop/variant/44696466915501> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "M / M / S" .
+
+<http://example.com/shop/variant/44696466948269> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "M / M / M" .
+
+<http://example.com/shop/variant/44696466981037> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "M / M / L" .
+
+<http://example.com/shop/variant/44696467013805> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "M / M / XL" .
+
+<http://example.com/shop/variant/44696467046573> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "M / L / S" .
+
+<http://example.com/shop/variant/44696467079341> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "M / L / M" .
+
+<http://example.com/shop/variant/44696467112109> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "M / L / L" .
+
+<http://example.com/shop/variant/44696467144877> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "M / L / XL" .
+
+<http://example.com/shop/variant/44696467177645> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "M / XL / S" .
+
+<http://example.com/shop/variant/44696467210413> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "M / XL / M" .
+
+<http://example.com/shop/variant/44696467243181> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "M / XL / L" .
+
+<http://example.com/shop/variant/44696467275949> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "M / XL / XL" .
+
+<http://example.com/shop/variant/44696467308717> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "M / XXL / S" .
+
+<http://example.com/shop/variant/44696467341485> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "M / XXL / M" .
+
+<http://example.com/shop/variant/44696467374253> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "M / XXL / L" .
+
+<http://example.com/shop/variant/44696467407021> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "M / XXL / XL" .
+
+<http://example.com/shop/variant/44696467439789> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "L / XS / M" .
+
+<http://example.com/shop/variant/44696467472557> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "L / XS / L" .
+
+<http://example.com/shop/variant/44696467505325> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "L / XS / XL" .
+
+<http://example.com/shop/variant/44696467538093> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "L / S / S" .
+
+<http://example.com/shop/variant/44696467570861> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "L / S / M" .
+
+<http://example.com/shop/variant/44696467603629> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "L / S / L" .
+
+<http://example.com/shop/variant/44696467636397> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "L / S / XL" .
+
+<http://example.com/shop/variant/44696467669165> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "L / M / S" .
+
+<http://example.com/shop/variant/44696467701933> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "L / M / M" .
+
+<http://example.com/shop/variant/44696467734701> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "L / M / L" .
+
+<http://example.com/shop/variant/44696467767469> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "L / M / XL" .
+
+<http://example.com/shop/variant/44696467800237> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "L / L / S" .
+
+<http://example.com/shop/variant/44696467833005> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "L / L / M" .
+
+<http://example.com/shop/variant/44696467865773> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "L / L / L" .
+
+<http://example.com/shop/variant/44696467898541> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "L / L / XL" .
+
+<http://example.com/shop/variant/44696467931309> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "L / XL / S" .
+
+<http://example.com/shop/variant/44696467964077> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "L / XL / M" .
+
+<http://example.com/shop/variant/44696467996845> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "L / XL / L" .
+
+<http://example.com/shop/variant/44696468029613> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "L / XL / XL" .
+
+<http://example.com/shop/variant/44696468062381> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "L / XXL / S" .
+
+<http://example.com/shop/variant/44696468095149> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "L / XXL / M" .
+
+<http://example.com/shop/variant/44696468127917> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "L / XXL / L" .
+
+<http://example.com/shop/variant/44696468160685> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "L / XXL / XL" .
+
+<http://example.com/shop/variant/44696468193453> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "XL / XS / M" .
+
+<http://example.com/shop/variant/44696468226221> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "XL / XS / L" .
+
+<http://example.com/shop/variant/44696468258989> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "XL / XS / XL" .
+
+<http://example.com/shop/variant/44696468291757> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "XL / S / S" .
+
+<http://example.com/shop/variant/44696468324525> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "XL / S / M" .
+
+<http://example.com/shop/variant/44696468357293> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "XL / S / L" .
+
+<http://example.com/shop/variant/44696468390061> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "XL / S / XL" .
+
+<http://example.com/shop/variant/44696468422829> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "XL / M / S" .
+
+<http://example.com/shop/variant/44696468455597> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "XL / M / M" .
+
+<http://example.com/shop/variant/44696468488365> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "XL / M / L" .
+
+<http://example.com/shop/variant/44696468521133> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "XL / M / XL" .
+
+<http://example.com/shop/variant/44696468553901> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "XL / L / S" .
+
+<http://example.com/shop/variant/44696468586669> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "XL / L / M" .
+
+<http://example.com/shop/variant/44696468619437> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "XL / L / L" .
+
+<http://example.com/shop/variant/44696468652205> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "XL / L / XL" .
+
+<http://example.com/shop/variant/44696468684973> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "XL / XL / S" .
+
+<http://example.com/shop/variant/44696468717741> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "XL / XL / M" .
+
+<http://example.com/shop/variant/44696468750509> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "XL / XL / L" .
+
+<http://example.com/shop/variant/44696468783277> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "XL / XL / XL" .
+
+<http://example.com/shop/variant/44696468816045> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "XL / XXL / S" .
+
+<http://example.com/shop/variant/44696468848813> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "XL / XXL / M" .
+
+<http://example.com/shop/variant/44696468881581> a ex:Variant ;
+    ex:available true ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "XL / XXL / L" .
+
+<http://example.com/shop/variant/44696468914349> a ex:Variant ;
+    ex:available false ;
+    ex:price "5349.00" ;
+    ex:product <http://example.com/shop/product/8180626030765> ;
+    ex:title "XL / XXL / XL" .
+
+<http://example.com/shop/variant/44696540512429> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "M / XS / S" .
+
+<http://example.com/shop/variant/44696540545197> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "M / XS / M" .
+
+<http://example.com/shop/variant/44696540577965> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "M / XS / L" .
+
+<http://example.com/shop/variant/44696540610733> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "M / XS / XL" .
+
+<http://example.com/shop/variant/44696540643501> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "M / S / S" .
+
+<http://example.com/shop/variant/44696540676269> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "M / S / M" .
+
+<http://example.com/shop/variant/44696540709037> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "M / S / L" .
+
+<http://example.com/shop/variant/44696540741805> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "M / S / XL" .
+
+<http://example.com/shop/variant/44696540774573> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "M / M / S" .
+
+<http://example.com/shop/variant/44696540807341> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "M / M / M" .
+
+<http://example.com/shop/variant/44696540840109> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "M / M / L" .
+
+<http://example.com/shop/variant/44696540872877> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "M / M / XL" .
+
+<http://example.com/shop/variant/44696540905645> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "M / L / S" .
+
+<http://example.com/shop/variant/44696540938413> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "M / L / M" .
+
+<http://example.com/shop/variant/44696540971181> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "M / L / L" .
+
+<http://example.com/shop/variant/44696541003949> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "M / L / XL" .
+
+<http://example.com/shop/variant/44696541036717> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "M / XL / S" .
+
+<http://example.com/shop/variant/44696541069485> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "M / XL / M" .
+
+<http://example.com/shop/variant/44696541102253> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "M / XL / L" .
+
+<http://example.com/shop/variant/44696541135021> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "M / XL / XL" .
+
+<http://example.com/shop/variant/44696541167789> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "M / XXL / S" .
+
+<http://example.com/shop/variant/44696541200557> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "M / XXL / M" .
+
+<http://example.com/shop/variant/44696541233325> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "M / XXL / L" .
+
+<http://example.com/shop/variant/44696541266093> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "M / XXL / XL" .
+
+<http://example.com/shop/variant/44696541298861> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "L / XS / S" .
+
+<http://example.com/shop/variant/44696541331629> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "L / XS / M" .
+
+<http://example.com/shop/variant/44696541364397> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "L / XS / L" .
+
+<http://example.com/shop/variant/44696541397165> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "L / XS / XL" .
+
+<http://example.com/shop/variant/44696541429933> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "L / S / S" .
+
+<http://example.com/shop/variant/44696541462701> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "L / S / M" .
+
+<http://example.com/shop/variant/44696541495469> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "L / S / L" .
+
+<http://example.com/shop/variant/44696541528237> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "L / S / XL" .
+
+<http://example.com/shop/variant/44696541561005> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "L / M / S" .
+
+<http://example.com/shop/variant/44696541593773> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "L / M / M" .
+
+<http://example.com/shop/variant/44696541626541> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "L / M / L" .
+
+<http://example.com/shop/variant/44696541659309> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "L / M / XL" .
+
+<http://example.com/shop/variant/44696541692077> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "L / L / S" .
+
+<http://example.com/shop/variant/44696541724845> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "L / L / M" .
+
+<http://example.com/shop/variant/44696541757613> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "L / L / L" .
+
+<http://example.com/shop/variant/44696541790381> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "L / L / XL" .
+
+<http://example.com/shop/variant/44696541823149> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "L / XL / S" .
+
+<http://example.com/shop/variant/44696541855917> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "L / XL / M" .
+
+<http://example.com/shop/variant/44696541888685> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "L / XL / L" .
+
+<http://example.com/shop/variant/44696541921453> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "L / XL / XL" .
+
+<http://example.com/shop/variant/44696541954221> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "L / XXL / S" .
+
+<http://example.com/shop/variant/44696541986989> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "L / XXL / M" .
+
+<http://example.com/shop/variant/44696542019757> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "L / XXL / L" .
+
+<http://example.com/shop/variant/44696542052525> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "L / XXL / XL" .
+
+<http://example.com/shop/variant/44696542085293> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "XL / XS / S" .
+
+<http://example.com/shop/variant/44696542118061> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "XL / XS / M" .
+
+<http://example.com/shop/variant/44696542150829> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "XL / XS / L" .
+
+<http://example.com/shop/variant/44696542183597> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "XL / XS / XL" .
+
+<http://example.com/shop/variant/44696542216365> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "XL / S / S" .
+
+<http://example.com/shop/variant/44696542249133> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "XL / S / M" .
+
+<http://example.com/shop/variant/44696542281901> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "XL / S / L" .
+
+<http://example.com/shop/variant/44696542314669> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "XL / S / XL" .
+
+<http://example.com/shop/variant/44696542347437> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "XL / M / S" .
+
+<http://example.com/shop/variant/44696542380205> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "XL / M / M" .
+
+<http://example.com/shop/variant/44696542412973> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "XL / M / L" .
+
+<http://example.com/shop/variant/44696542445741> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "XL / M / XL" .
+
+<http://example.com/shop/variant/44696542478509> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "XL / L / S" .
+
+<http://example.com/shop/variant/44696542511277> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "XL / L / M" .
+
+<http://example.com/shop/variant/44696542544045> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "XL / L / L" .
+
+<http://example.com/shop/variant/44696542576813> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "XL / L / XL" .
+
+<http://example.com/shop/variant/44696542609581> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "XL / XL / S" .
+
+<http://example.com/shop/variant/44696542642349> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "XL / XL / M" .
+
+<http://example.com/shop/variant/44696542675117> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "XL / XL / L" .
+
+<http://example.com/shop/variant/44696542707885> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "XL / XL / XL" .
+
+<http://example.com/shop/variant/44696542740653> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "XL / XXL / S" .
+
+<http://example.com/shop/variant/44696542773421> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "XL / XXL / M" .
+
+<http://example.com/shop/variant/44696542806189> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "XL / XXL / L" .
+
+<http://example.com/shop/variant/44696542838957> a ex:Variant ;
+    ex:available true ;
+    ex:price "5799.00" ;
+    ex:product <http://example.com/shop/product/8180625965229> ;
+    ex:title "XL / XXL / XL" .
+
+<http://example.com/shop/variant/44696558829741> a ex:Variant ;
+    ex:available true ;
+    ex:price "3299.00" ;
+    ex:product <http://example.com/shop/product/8180625932461> ;
+    ex:title "M / S" .
+
+<http://example.com/shop/variant/44696558862509> a ex:Variant ;
+    ex:available true ;
+    ex:price "3299.00" ;
+    ex:product <http://example.com/shop/product/8180625932461> ;
+    ex:title "M / M" .
+
+<http://example.com/shop/variant/44696558895277> a ex:Variant ;
+    ex:available true ;
+    ex:price "3299.00" ;
+    ex:product <http://example.com/shop/product/8180625932461> ;
+    ex:title "M / L" .
+
+<http://example.com/shop/variant/44696558928045> a ex:Variant ;
+    ex:available true ;
+    ex:price "3299.00" ;
+    ex:product <http://example.com/shop/product/8180625932461> ;
+    ex:title "M / XL" .
+
+<http://example.com/shop/variant/44696558960813> a ex:Variant ;
+    ex:available true ;
+    ex:price "3299.00" ;
+    ex:product <http://example.com/shop/product/8180625932461> ;
+    ex:title "L / S" .
+
+<http://example.com/shop/variant/44696558993581> a ex:Variant ;
+    ex:available true ;
+    ex:price "3299.00" ;
+    ex:product <http://example.com/shop/product/8180625932461> ;
+    ex:title "L / M" .
+
+<http://example.com/shop/variant/44696559026349> a ex:Variant ;
+    ex:available true ;
+    ex:price "3299.00" ;
+    ex:product <http://example.com/shop/product/8180625932461> ;
+    ex:title "L / L" .
+
+<http://example.com/shop/variant/44696559059117> a ex:Variant ;
+    ex:available true ;
+    ex:price "3299.00" ;
+    ex:product <http://example.com/shop/product/8180625932461> ;
+    ex:title "L / XL" .
+
+<http://example.com/shop/variant/44696559091885> a ex:Variant ;
+    ex:available true ;
+    ex:price "3299.00" ;
+    ex:product <http://example.com/shop/product/8180625932461> ;
+    ex:title "XL / S" .
+
+<http://example.com/shop/variant/44696559124653> a ex:Variant ;
+    ex:available true ;
+    ex:price "3299.00" ;
+    ex:product <http://example.com/shop/product/8180625932461> ;
+    ex:title "XL / M" .
+
+<http://example.com/shop/variant/44696559157421> a ex:Variant ;
+    ex:available true ;
+    ex:price "3299.00" ;
+    ex:product <http://example.com/shop/product/8180625932461> ;
+    ex:title "XL / L" .
+
+<http://example.com/shop/variant/44696559190189> a ex:Variant ;
+    ex:available true ;
+    ex:price "3299.00" ;
+    ex:product <http://example.com/shop/product/8180625932461> ;
+    ex:title "XL / XL" .
+
+<http://example.com/shop/variant/44696611520685> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180625899693> ;
+    ex:title "M" .
+
+<http://example.com/shop/variant/44696611553453> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180625899693> ;
+    ex:title "L" .
+
+<http://example.com/shop/variant/44696611586221> a ex:Variant ;
+    ex:available true ;
+    ex:price "2099.00" ;
+    ex:product <http://example.com/shop/product/8180625899693> ;
+    ex:title "XL" .
+
+<http://example.com/shop/variant/44704416661677> a ex:Variant ;
+    ex:available false ;
+    ex:price "799.00" ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:title "XL / Light Peach" .
+
+<http://example.com/shop/variant/44704416694445> a ex:Variant ;
+    ex:available true ;
+    ex:price "799.00" ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:title "XL / Pink" .
+
+<http://example.com/shop/variant/44704416727213> a ex:Variant ;
+    ex:available true ;
+    ex:price "799.00" ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:title "XL / White" .
+
+<http://example.com/shop/variant/44704416759981> a ex:Variant ;
+    ex:available true ;
+    ex:price "799.00" ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:title "XL / Peach" .
+
+<http://example.com/shop/variant/44704416792749> a ex:Variant ;
+    ex:available false ;
+    ex:price "799.00" ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:title "XL / Sky Blue" .
+
+<http://example.com/shop/variant/44704416825517> a ex:Variant ;
+    ex:available false ;
+    ex:price "799.00" ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:title "L / Light Peach" .
+
+<http://example.com/shop/variant/44704416858285> a ex:Variant ;
+    ex:available false ;
+    ex:price "799.00" ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:title "L / Pink" .
+
+<http://example.com/shop/variant/44704416891053> a ex:Variant ;
+    ex:available true ;
+    ex:price "799.00" ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:title "L / White" .
+
+<http://example.com/shop/variant/44704416923821> a ex:Variant ;
+    ex:available true ;
+    ex:price "799.00" ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:title "L / Peach" .
+
+<http://example.com/shop/variant/44704416956589> a ex:Variant ;
+    ex:available false ;
+    ex:price "799.00" ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:title "L / Sky Blue" .
+
+<http://example.com/shop/variant/44704416989357> a ex:Variant ;
+    ex:available false ;
+    ex:price "799.00" ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:title "M / Light Peach" .
+
+<http://example.com/shop/variant/44704417022125> a ex:Variant ;
+    ex:available false ;
+    ex:price "799.00" ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:title "M / Pink" .
+
+<http://example.com/shop/variant/44704417054893> a ex:Variant ;
+    ex:available true ;
+    ex:price "799.00" ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:title "M / White" .
+
+<http://example.com/shop/variant/44704417087661> a ex:Variant ;
+    ex:available true ;
+    ex:price "799.00" ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:title "M / Peach" .
+
+<http://example.com/shop/variant/44704417120429> a ex:Variant ;
+    ex:available false ;
+    ex:price "799.00" ;
+    ex:product <http://example.com/shop/product/8180628258989> ;
+    ex:title "M / Sky Blue" .
+
+<http://example.com/shop/variant/44704623755437> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:title "M / Peach" .
+
+<http://example.com/shop/variant/44704623788205> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:title "M / Sky Blue" .
+
+<http://example.com/shop/variant/44704623820973> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:title "M / White" .
+
+<http://example.com/shop/variant/44704623853741> a ex:Variant ;
+    ex:available true ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:title "M / Pistachio Green" .
+
+<http://example.com/shop/variant/44704623886509> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:title "M / Light Peach" .
+
+<http://example.com/shop/variant/44704623919277> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:title "M / Cornflower blue" .
+
+<http://example.com/shop/variant/44704623952045> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:title "M / Teal Green" .
+
+<http://example.com/shop/variant/44704623984813> a ex:Variant ;
+    ex:available true ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:title "M / Red" .
+
+<http://example.com/shop/variant/44704624017581> a ex:Variant ;
+    ex:available true ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:title "M / Pink" .
+
+<http://example.com/shop/variant/44704624050349> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:title "L / Peach" .
+
+<http://example.com/shop/variant/44704624083117> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:title "L / Sky Blue" .
+
+<http://example.com/shop/variant/44704624115885> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:title "L / White" .
+
+<http://example.com/shop/variant/44704624148653> a ex:Variant ;
+    ex:available true ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:title "L / Pistachio Green" .
+
+<http://example.com/shop/variant/44704624181421> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:title "L / Light Peach" .
+
+<http://example.com/shop/variant/44704624214189> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:title "L / Cornflower blue" .
+
+<http://example.com/shop/variant/44704624246957> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:title "L / Teal Green" .
+
+<http://example.com/shop/variant/44704624279725> a ex:Variant ;
+    ex:available true ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:title "L / Red" .
+
+<http://example.com/shop/variant/44704624312493> a ex:Variant ;
+    ex:available true ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:title "L / Pink" .
+
+<http://example.com/shop/variant/44704624345261> a ex:Variant ;
+    ex:available true ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:title "XL / Peach" .
+
+<http://example.com/shop/variant/44704624378029> a ex:Variant ;
+    ex:available true ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:title "XL / Sky Blue" .
+
+<http://example.com/shop/variant/44704624410797> a ex:Variant ;
+    ex:available true ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:title "XL / White" .
+
+<http://example.com/shop/variant/44704624443565> a ex:Variant ;
+    ex:available true ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:title "XL / Pistachio Green" .
+
+<http://example.com/shop/variant/44704624476333> a ex:Variant ;
+    ex:available true ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:title "XL / Light Peach" .
+
+<http://example.com/shop/variant/44704624509101> a ex:Variant ;
+    ex:available true ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:title "XL / Cornflower blue" .
+
+<http://example.com/shop/variant/44704624541869> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:title "XL / Teal Green" .
+
+<http://example.com/shop/variant/44704624574637> a ex:Variant ;
+    ex:available true ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:title "XL / Red" .
+
+<http://example.com/shop/variant/44704624607405> a ex:Variant ;
+    ex:available true ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628062381> ;
+    ex:title "XL / Pink" .
+
+<http://example.com/shop/variant/44704659636397> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628619437> ;
+    ex:title "M / Powder Blue" .
+
+<http://example.com/shop/variant/44704659669165> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628619437> ;
+    ex:title "M / White" .
+
+<http://example.com/shop/variant/44704659701933> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628619437> ;
+    ex:title "M / Light Peach" .
+
+<http://example.com/shop/variant/44704659734701> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628619437> ;
+    ex:title "L / Powder Blue" .
+
+<http://example.com/shop/variant/44704659767469> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628619437> ;
+    ex:title "L / White" .
+
+<http://example.com/shop/variant/44704659800237> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628619437> ;
+    ex:title "L / Light Peach" .
+
+<http://example.com/shop/variant/44704659833005> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628619437> ;
+    ex:title "XL / Powder Blue" .
+
+<http://example.com/shop/variant/44704659865773> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628619437> ;
+    ex:title "XL / White" .
+
+<http://example.com/shop/variant/44704659898541> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628619437> ;
+    ex:title "XL / Light Peach" .
+
+<http://example.com/shop/variant/44704701382829> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "L / Pistachio Green Sleeveless" .
+
+<http://example.com/shop/variant/44704701415597> a ex:Variant ;
+    ex:available true ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "L / Pink" .
+
+<http://example.com/shop/variant/44704701448365> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "L / Light Peach Sleeveless" .
+
+<http://example.com/shop/variant/44704701481133> a ex:Variant ;
+    ex:available true ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "L / Dark Peach" .
+
+<http://example.com/shop/variant/44704701513901> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "L / Teal Green" .
+
+<http://example.com/shop/variant/44704701546669> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "L / White Sleeveless" .
+
+<http://example.com/shop/variant/44704701579437> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "L / Orange" .
+
+<http://example.com/shop/variant/44704701612205> a ex:Variant ;
+    ex:available true ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "L / Sky Blue" .
+
+<http://example.com/shop/variant/44704701644973> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "L / Red" .
+
+<http://example.com/shop/variant/44704701677741> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "L / Navy Blue" .
+
+<http://example.com/shop/variant/44704701710509> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "M / Pistachio Green Sleeveless" .
+
+<http://example.com/shop/variant/44704701743277> a ex:Variant ;
+    ex:available true ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "M / Pink" .
+
+<http://example.com/shop/variant/44704701776045> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "M / Light Peach Sleeveless" .
+
+<http://example.com/shop/variant/44704701808813> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "M / Dark Peach" .
+
+<http://example.com/shop/variant/44704701841581> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "M / Teal Green" .
+
+<http://example.com/shop/variant/44704701874349> a ex:Variant ;
+    ex:available true ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "M / White Sleeveless" .
+
+<http://example.com/shop/variant/44704701907117> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "M / Orange" .
+
+<http://example.com/shop/variant/44704701939885> a ex:Variant ;
+    ex:available true ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "M / Sky Blue" .
+
+<http://example.com/shop/variant/44704701972653> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "M / Red" .
+
+<http://example.com/shop/variant/44704702005421> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "M / Navy Blue" .
+
+<http://example.com/shop/variant/44704702038189> a ex:Variant ;
+    ex:available true ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "XL / Pistachio Green Sleeveless" .
+
+<http://example.com/shop/variant/44704702070957> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "XL / Pink" .
+
+<http://example.com/shop/variant/44704702103725> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "XL / Light Peach Sleeveless" .
+
+<http://example.com/shop/variant/44704702136493> a ex:Variant ;
+    ex:available true ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "XL / Dark Peach" .
+
+<http://example.com/shop/variant/44704702169261> a ex:Variant ;
+    ex:available true ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "XL / Teal Green" .
+
+<http://example.com/shop/variant/44704702202029> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "XL / White Sleeveless" .
+
+<http://example.com/shop/variant/44704702234797> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "XL / Orange" .
+
+<http://example.com/shop/variant/44704702267565> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "XL / Sky Blue" .
+
+<http://example.com/shop/variant/44704702300333> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "XL / Red" .
+
+<http://example.com/shop/variant/44704702333101> a ex:Variant ;
+    ex:available false ;
+    ex:price "999.00" ;
+    ex:product <http://example.com/shop/product/8180628029613> ;
+    ex:title "XL / Navy Blue" .
+
+<http://example.com/shop/variant/44704813023405> a ex:Variant ;
+    ex:available true ;
+    ex:price "899.00" ;
+    ex:product <http://example.com/shop/product/8251864416429> ;
+    ex:title "Default Title" .
+
+<http://example.com/shop/variant/44831303532717> a ex:Variant ;
+    ex:available false ;
+    ex:price "500.00" ;
+    ex:product <http://example.com/shop/product/8291006415021> ;
+    ex:title "₹500.00" .
+
+<http://example.com/shop/variant/44831303565485> a ex:Variant ;
+    ex:available false ;
+    ex:price "1000.00" ;
+    ex:product <http://example.com/shop/product/8291006415021> ;
+    ex:title "₹1000.00" .
+
+<http://example.com/shop/variant/44831303598253> a ex:Variant ;
+    ex:available false ;
+    ex:price "2500.00" ;
+    ex:product <http://example.com/shop/product/8291006415021> ;
+    ex:title "₹2500.00" .
+
+<http://example.com/shop/variant/44831312773293> a ex:Variant ;
+    ex:available false ;
+    ex:price "5000.00" ;
+    ex:product <http://example.com/shop/product/8291006415021> ;
+    ex:title "₹5000.00" .
+
+<http://example.com/shop/variant/44858069156013> a ex:Variant ;
+    ex:available false ;
+    ex:price "10000.00" ;
+    ex:product <http://example.com/shop/product/8291006415021> ;
+    ex:title "₹10000" .
+
+<http://example.com/shop/variant/44885206073517> a ex:Variant ;
+    ex:available false ;
+    ex:price "399.00" ;
+    ex:product <http://example.com/shop/product/8180625735853> ;
+    ex:title "XS" .
+
+<http://example.com/shop/variant/44885206106285> a ex:Variant ;
+    ex:available false ;
+    ex:price "399.00" ;
+    ex:product <http://example.com/shop/product/8180625735853> ;
+    ex:title "S" .
+
+<http://example.com/shop/variant/44885206139053> a ex:Variant ;
+    ex:available true ;
+    ex:price "399.00" ;
+    ex:product <http://example.com/shop/product/8180625735853> ;
+    ex:title "M" .
+
+<http://example.com/shop/variant/44885206171821> a ex:Variant ;
+    ex:available true ;
+    ex:price "399.00" ;
+    ex:product <http://example.com/shop/product/8180625735853> ;
+    ex:title "L" .
+
+<http://example.com/shop/variant/44885206204589> a ex:Variant ;
+    ex:available true ;
+    ex:price "399.00" ;
+    ex:product <http://example.com/shop/product/8180625735853> ;
+    ex:title "XL" .
+
+<http://example.com/shop/variant/44885206237357> a ex:Variant ;
+    ex:available true ;
+    ex:price "399.00" ;
+    ex:product <http://example.com/shop/product/8180625735853> ;
+    ex:title "2XL" .
+
+<http://example.com/shop/variant/44885206466733> a ex:Variant ;
+    ex:available false ;
+    ex:price "499.00" ;
+    ex:product <http://example.com/shop/product/8180625670317> ;
+    ex:title "XS" .
+
+<http://example.com/shop/variant/44885206499501> a ex:Variant ;
+    ex:available false ;
+    ex:price "499.00" ;
+    ex:product <http://example.com/shop/product/8180625670317> ;
+    ex:title "S" .
+
+<http://example.com/shop/variant/44885206532269> a ex:Variant ;
+    ex:available true ;
+    ex:price "499.00" ;
+    ex:product <http://example.com/shop/product/8180625670317> ;
+    ex:title "M" .
+
+<http://example.com/shop/variant/44885206565037> a ex:Variant ;
+    ex:available true ;
+    ex:price "499.00" ;
+    ex:product <http://example.com/shop/product/8180625670317> ;
+    ex:title "L" .
+
+<http://example.com/shop/variant/44885206597805> a ex:Variant ;
+    ex:available true ;
+    ex:price "499.00" ;
+    ex:product <http://example.com/shop/product/8180625670317> ;
+    ex:title "XL" .
+
+<http://example.com/shop/variant/44885206630573> a ex:Variant ;
+    ex:available true ;
+    ex:price "499.00" ;
+    ex:product <http://example.com/shop/product/8180625670317> ;
+    ex:title "XXL" .
+
+<http://example.com/shop/variant/44904533786797> a ex:Variant ;
+    ex:available false ;
+    ex:price "349.00" ;
+    ex:product <http://example.com/shop/product/8180625637549> ;
+    ex:title "XS" .
+
+<http://example.com/shop/variant/44904533819565> a ex:Variant ;
+    ex:available true ;
+    ex:price "349.00" ;
+    ex:product <http://example.com/shop/product/8180625637549> ;
+    ex:title "S" .
+
+<http://example.com/shop/variant/44904534245549> a ex:Variant ;
+    ex:available true ;
+    ex:price "349.00" ;
+    ex:product <http://example.com/shop/product/8180625637549> ;
+    ex:title "M" .
+
+<http://example.com/shop/variant/44904534278317> a ex:Variant ;
+    ex:available true ;
+    ex:price "349.00" ;
+    ex:product <http://example.com/shop/product/8180625637549> ;
+    ex:title "L" .
+
+<http://example.com/shop/variant/44904534311085> a ex:Variant ;
+    ex:available true ;
+    ex:price "349.00" ;
+    ex:product <http://example.com/shop/product/8180625637549> ;
+    ex:title "XL" .
+
+<http://example.com/shop/variant/44904534442157> a ex:Variant ;
+    ex:available false ;
+    ex:price "349.00" ;
+    ex:product <http://example.com/shop/product/8180625637549> ;
+    ex:title "XXL" .
+
+<http://example.com/shop/product/8180625440941> a ex:Product ;
+    ex:createdAt "2025-05-12T20:35:18+05:30" ;
+    ex:handle "maternity-robe-lemon-yellow-floral-lounge-wear" ;
+    ex:publishedAt "2025-05-12T20:35:18+05:30" ;
+    ex:title "Maternity Robe - Lemon Yellow  Floral Lounge Wear" ;
+    ex:updatedAt "2025-09-15T23:20:09+05:30" ;
+    ex:vendor "My Store" .
+
+<http://example.com/shop/product/8180625473709> a ex:Product ;
+    ex:createdAt "2025-05-12T20:35:19+05:30" ;
+    ex:handle "maternity-robe-powder-blue-floral-lounge-wear" ;
+    ex:publishedAt "2025-05-12T20:35:19+05:30" ;
+    ex:title "Maternity Robe - Powder Blue  Floral Lounge Wear" ;
+    ex:updatedAt "2025-09-15T23:20:09+05:30" ;
+    ex:vendor "My Store" .
+
+<http://example.com/shop/product/8180625539245> a ex:Product ;
+    ex:createdAt "2025-05-12T20:35:20+05:30" ;
+    ex:handle "maternity-robe-peach-floral-lounge-wear" ;
+    ex:publishedAt "2025-05-12T20:35:20+05:30" ;
+    ex:title "Maternity Robe - Peach Floral Lounge Wear" ;
+    ex:updatedAt "2025-09-15T23:20:09+05:30" ;
+    ex:vendor "My Store" .
+
+<http://example.com/shop/product/8180625572013> a ex:Product ;
+    ex:createdAt "2025-05-12T20:35:21+05:30" ;
+    ex:handle "just-conceived-baby-record-book" ;
+    ex:publishedAt "2025-05-12T20:35:21+05:30" ;
+    ex:title "Just Conceived - Baby Record Book" ;
+    ex:updatedAt "2025-09-15T23:20:09+05:30" ;
+    ex:vendor "My Store" .
+
+<http://example.com/shop/product/8180625768621> a ex:Product ;
+    ex:createdAt "2025-05-12T20:35:25+05:30" ;
+    ex:handle "pregnancy-soak-lavender-salts-for-postpartum-recovery" ;
+    ex:hasTag "Baby Shower Gift ideas",
+        "Hospital essentials",
+        "Motherhood",
+        "Pregnancy" ;
+    ex:publishedAt "2025-05-12T20:35:25+05:30" ;
+    ex:title "Pregnancy Soak - Lavender Salts for Postpartum Recovery" ;
+    ex:updatedAt "2025-09-15T23:20:09+05:30" ;
+    ex:vendor "My Store" .
+
+<http://example.com/shop/product/8180625866925> a ex:Product ;
+    ex:createdAt "2025-05-12T20:35:26+05:30" ;
+    ex:handle "reusable-breast-pads-pack-of-4-pairs" ;
+    ex:hasTag "Breast Pads",
+        "Breastfeeding",
+        "Feeding",
+        "Feeding Friendly",
+        "Lactation",
+        "Motherhood",
+        "Nursing",
+        "Pregnancy",
+        "Reusable Breast Pads" ;
+    ex:publishedAt "2025-05-12T20:35:26+05:30" ;
+    ex:title "Reusable Breast Pads (Pack of 4 Pairs )" ;
+    ex:updatedAt "2025-09-15T23:20:09+05:30" ;
+    ex:vendor "My Store" .
+
+<http://example.com/shop/product/8291006415021> a ex:Product ;
+    ex:createdAt "2025-08-22T10:54:16+05:30" ;
+    ex:handle "just-conceived-egift-card" ;
+    ex:publishedAt "2025-08-22T10:54:19+05:30" ;
+    ex:title "Just Conceived eGift Card" ;
+    ex:updatedAt "2025-09-15T23:20:09+05:30" ;
+    ex:vendor "My Store" .
+
+<http://example.com/shop/product/8180626096301> a ex:Product ;
+    ex:createdAt "2025-05-12T20:35:31+05:30" ;
+    ex:handle "first-trimester-essentials-kit" ;
+    ex:hasTag "Maternity kit",
+        "Motherhood",
+        "Pregnancy" ;
+    ex:publishedAt "2025-05-12T20:35:31+05:30" ;
+    ex:title "First Trimester Essentials Kit" ;
+    ex:updatedAt "2025-09-15T23:20:09+05:30" ;
+    ex:vendor "My Store" .
+
+<http://example.com/shop/product/8180625637549> a ex:Product ;
+    ex:createdAt "2025-05-12T20:35:23+05:30" ;
+    ex:handle "pregawear-disposable-pregnancy-panty-for-minor-discharge" ;
+    ex:publishedAt "2025-05-12T20:35:23+05:30" ;
+    ex:title "Pregawear Disposable Pregnancy Panty for Minor Discharge" ;
+    ex:updatedAt "2025-09-15T23:20:09+05:30" ;
+    ex:vendor "My Store" .
+
+<http://example.com/shop/product/8180625670317> a ex:Product ;
+    ex:createdAt "2025-05-12T20:35:23+05:30" ;
+    ex:handle "pregawear-lochia-maternity-panty-post-delivery-extra-heavy-flow" ;
+    ex:publishedAt "2025-05-12T20:35:23+05:30" ;
+    ex:title "Pregawear Lochia Maternity Panty |Post Delivery|Extra Heavy Flow" ;
+    ex:updatedAt "2025-09-15T23:20:09+05:30" ;
+    ex:vendor "My Store" .
+
+<http://example.com/shop/product/8180625735853> a ex:Product ;
+    ex:createdAt "2025-05-12T20:35:24+05:30" ;
+    ex:handle "pregawear-postpartum-disposable-pregnancy-panty-for-medium-heavy-flow" ;
+    ex:publishedAt "2025-05-12T20:35:24+05:30" ;
+    ex:title "Pregawear Postpartum Disposable Pregnancy Panty for Medium - Heavy Flow" ;
+    ex:updatedAt "2025-09-15T23:20:09+05:30" ;
+    ex:vendor "My Store" .
+
+<http://example.com/shop/product/8180626292909> a ex:Product ;
+    ex:createdAt "2025-05-12T20:35:36+05:30" ;
+    ex:handle "just-conceived-guide-navigating-motherhood-one-chapter-at-a-time" ;
+    ex:hasTag "Motherhood",
+        "Parenting" ;
+    ex:publishedAt "2025-05-12T20:35:35+05:30" ;
+    ex:title "Just Conceived Guide - Navigating Motherhood One chapter at a time" ;
+    ex:updatedAt "2025-09-15T23:20:09+05:30" ;
+    ex:vendor "My Store" .
+
+<http://example.com/shop/product/8180628422829> a ex:Product ;
+    ex:createdAt "2025-05-12T20:36:28+05:30" ;
+    ex:handle "bright-whites-lavender-field" ;
+    ex:publishedAt "2025-05-12T20:36:28+05:30" ;
+    ex:title "Bright Whites - Sleeves Lavender Field" ;
+    ex:updatedAt "2025-09-15T23:20:09+05:30" ;
+    ex:vendor "My Store" .
+
+<http://example.com/shop/product/8251864416429> a ex:Product ;
+    ex:createdAt "2025-07-19T21:23:33+05:30" ;
+    ex:handle "just-conceived-guide-navigating-motherhood-one-chapter-at-a-time-1" ;
+    ex:hasTag "Baby Shower Gift ideas",
+        "Maternity kit",
+        "Motherhood",
+        "Parenting",
+        "Pregnancy" ;
+    ex:publishedAt "2025-07-19T21:23:34+05:30" ;
+    ex:title "Just Conceived Guide - Navigating Motherhood One chapter at a time" ;
+    ex:updatedAt "2025-09-15T23:20:09+05:30" ;
+    ex:vendor "My Store" .
+
+<http://example.com/shop/product/8180626129069> a ex:Product ;
+    ex:createdAt "2025-05-12T20:35:32+05:30" ;
+    ex:handle "second-trimester-essentials-kit" ;
+    ex:hasTag "Maternity kit",
+        "Motherhood",
+        "Pregnancy",
+        "Pregnancy Gifting" ;
+    ex:publishedAt "2025-05-12T20:35:32+05:30" ;
+    ex:title "Second Trimester Essentials Kit" ;
+    ex:updatedAt "2025-09-15T23:20:09+05:30" ;
+    ex:vendor "My Store" .
+
+<http://example.com/shop/product/8180626423981> a ex:Product ;
+    ex:createdAt "2025-05-12T20:35:38+05:30" ;
+    ex:handle "bump-and-blessings-bundle-for-new-parents" ;
+    ex:hasTag "Baby Gifting",
+        "Baby Shower Gift ideas",
+        "Baby Shower Gifts",
+        "Maternity kit" ;
+    ex:publishedAt "2025-05-12T20:35:38+05:30" ;
+    ex:title "Bump and Blessings Bundle for New Parents" ;
+    ex:updatedAt "2025-09-15T23:20:09+05:30" ;
+    ex:vendor "My Store" .
+
+<http://example.com/shop/product/8180625899693> a ex:Product ;
+    ex:createdAt "2025-05-12T20:35:27+05:30" ;
+    ex:handle "nourish-nurse-mini-kit" ;
+    ex:hasTag "Baby Gifting",
+        "Breastfeeding",
+        "Lactation",
+        "Maternity kit",
+        "Motherhood",
+        "Parenting",
+        "Pregnancy",
+        "Pregnancy Gifting" ;
+    ex:publishedAt "2025-05-12T20:35:27+05:30" ;
+    ex:title "Nourish & Nurse Mini Kit" ;
+    ex:updatedAt "2025-09-15T23:20:09+05:30" ;
+    ex:vendor "My Store" .
+
+<http://example.com/shop/product/8180628652205> a ex:Product ;
+    ex:createdAt "2025-05-12T20:36:33+05:30" ;
+    ex:handle "maternity-gown-white-with-sunflowers" ;
+    ex:publishedAt "2025-05-12T20:36:33+05:30" ;
+    ex:title "Maternity & Nursing Gowns - Sunflowers Sleeveless" ;
+    ex:updatedAt "2025-09-15T23:20:09+05:30" ;
+    ex:vendor "My Store" .
+
+<http://example.com/shop/product/8180626194605> a ex:Product ;
+    ex:createdAt "2025-05-12T20:35:34+05:30" ;
+    ex:handle "baby-shower-gift-kit" ;
+    ex:hasTag "Baby Shower Gift ideas",
+        "Baby Shower Gifts",
+        "Maternity kit" ;
+    ex:publishedAt "2025-05-12T20:35:34+05:30" ;
+    ex:title "Baby Shower Gift Kit" ;
+    ex:updatedAt "2025-09-15T23:20:09+05:30" ;
+    ex:vendor "My Store" .
+
+<http://example.com/shop/product/8180626391213> a ex:Product ;
+    ex:createdAt "2025-05-12T20:35:37+05:30" ;
+    ex:handle "c-section-recovery-kit" ;
+    ex:hasTag "C section recovery kit",
+        "Hospital Kit",
+        "Maternity kit",
+        "Pregnancy Gifting" ;
+    ex:publishedAt "2025-05-12T20:35:37+05:30" ;
+    ex:title "C section Recovery Kit" ;
+    ex:updatedAt "2025-09-15T23:20:09+05:30" ;
+    ex:vendor "My Store" .
+
+<http://example.com/shop/product/8180626456749> a ex:Product ;
+    ex:createdAt "2025-05-12T20:35:39+05:30" ;
+    ex:handle "mommy-baby-bliss-kit" ;
+    ex:hasTag "Baby Gifting",
+        "Baby Shower Gift ideas",
+        "Baby Shower Gifts",
+        "Maternity kit" ;
+    ex:publishedAt "2025-05-12T20:35:39+05:30" ;
+    ex:title "Mommy & Baby Bliss Kit" ;
+    ex:updatedAt "2025-09-15T23:20:09+05:30" ;
+    ex:vendor "My Store" .
+
+<http://example.com/shop/product/8180625932461> a ex:Product ;
+    ex:createdAt "2025-05-12T20:35:28+05:30" ;
+    ex:handle "breastfeeding-essentials-kit" ;
+    ex:hasTag "Baby Shower Gift ideas",
+        "Baby Shower Gifts",
+        "Breastfeeding",
+        "Lactation",
+        "Maternity kit",
+        "Motherhood",
+        "Pregnancy" ;
+    ex:publishedAt "2025-05-12T20:35:28+05:30" ;
+    ex:title "Breastfeeding Essentials Kit" ;
+    ex:updatedAt "2025-09-15T23:20:09+05:30" ;
+    ex:vendor "My Store" .
+
+<http://example.com/shop/product/8180628619437> a ex:Product ;
+    ex:createdAt "2025-05-12T20:36:32+05:30" ;
+    ex:handle "maternity-nursing-gowns-floral-peach-pink" ;
+    ex:publishedAt "2025-05-12T20:36:32+05:30" ;
+    ex:title "Maternity & Nursing Gowns - Small Flowers Sleeveless" ;
+    ex:updatedAt "2025-09-15T23:20:09+05:30" ;
+    ex:vendor "My Store" .
+
+<http://example.com/shop/product/8180626161837> a ex:Product ;
+    ex:createdAt "2025-05-12T20:35:33+05:30" ;
+    ex:handle "third-trimester-essentials-kit" ;
+    ex:hasTag "Maternity kit",
+        "Pregnancy",
+        "Third Trimester" ;
+    ex:publishedAt "2025-05-12T20:35:33+05:30" ;
+    ex:title "Third Trimester Essentials Kit" ;
+    ex:updatedAt "2025-09-15T23:20:09+05:30" ;
+    ex:vendor "My Store" .
+
+<http://example.com/shop/product/8180628258989> a ex:Product ;
+    ex:createdAt "2025-05-12T20:36:24+05:30" ;
+    ex:handle "short-maternity-nursing-gowns-sunshine-yellow" ;
+    ex:publishedAt "2025-05-12T20:36:24+05:30" ;
+    ex:title "Maternity & Nursing Gowns - Floral Wreath Short Sleeveless" ;
+    ex:updatedAt "2025-09-15T23:20:09+05:30" ;
+    ex:vendor "My Store" .
+
+<http://example.com/shop/product/8180626325677> a ex:Product ;
+    ex:createdAt "2025-05-12T20:35:36+05:30" ;
+    ex:handle "intimate-care-kit" ;
+    ex:publishedAt "2025-05-12T20:35:36+05:30" ;
+    ex:title "Intimate Care Kit" ;
+    ex:updatedAt "2025-09-15T23:20:09+05:30" ;
+    ex:vendor "My Store" .
+
+<http://example.com/shop/product/8180628062381> a ex:Product ;
+    ex:createdAt "2025-05-12T20:36:19+05:30" ;
+    ex:handle "maternity-nursing-gowns-sunshine-yellow-sleeves-floral-wreath" ;
+    ex:publishedAt "2025-05-12T20:36:19+05:30" ;
+    ex:title "Maternity & Nursing Gowns - Floral Wreath - Sleeves" ;
+    ex:updatedAt "2025-09-15T23:20:09+05:30" ;
+    ex:vendor "My Store" .
+
+<http://example.com/shop/product/8180628029613> a ex:Product ;
+    ex:createdAt "2025-05-12T20:36:18+05:30" ;
+    ex:handle "maternity-nursing-gowns-sunshine-yellow-floral-wreath" ;
+    ex:publishedAt "2025-05-12T20:36:18+05:30" ;
+    ex:title "Maternity & Nursing Gowns -Floral Wreath Sleeveless" ;
+    ex:updatedAt "2025-09-15T23:20:09+05:30" ;
+    ex:vendor "My Store" .
+
+<http://example.com/shop/product/8180625965229> a ex:Product ;
+    ex:createdAt "2025-05-12T20:35:29+05:30" ;
+    ex:handle "postpartum-essentials-kit" ;
+    ex:hasTag "Baby Shower Gift ideas",
+        "Baby Shower Gifts",
+        "Maternity kit",
+        "Motherhood",
+        "Pregnancy" ;
+    ex:publishedAt "2025-05-12T20:35:29+05:30" ;
+    ex:title "Postpartum Essentials Kit" ;
+    ex:updatedAt "2025-09-15T23:20:09+05:30" ;
+    ex:vendor "My Store" .
+
+<http://example.com/shop/product/8180626030765> a ex:Product ;
+    ex:createdAt "2025-05-12T20:35:30+05:30" ;
+    ex:handle "hospital-essentials-kit" ;
+    ex:hasTag "Baby Gifting",
+        "Baby Shower Gift ideas",
+        "Baby Shower Gifts",
+        "Maternity kit",
+        "Motherhood" ;
+    ex:publishedAt "2025-05-12T20:35:30+05:30" ;
+    ex:title "Hospital Essentials Kit" ;
+    ex:updatedAt "2025-09-15T23:20:09+05:30" ;
+    ex:vendor "My Store" .
+
